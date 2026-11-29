@@ -1,0 +1,286 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词）",
+      "words": [
+        {
+          "word": "secretary",
+          "level": "B1",
+          "match": [
+            "secretary"
+          ],
+          "en": "n. 秘书"
+        },
+        {
+          "word": "complain",
+          "level": "B1",
+          "match": [
+            "complain"
+          ],
+          "en": "v. 抱怨"
+        },
+        {
+          "word": "refrigerator",
+          "level": "A2",
+          "match": [
+            "refrigerator"
+          ],
+          "en": "n. 冰箱"
+        },
+        {
+          "word": "foreign",
+          "level": "A2",
+          "match": [
+            "foreign"
+          ],
+          "en": "adj. 外国的"
+        },
+        {
+          "word": "snack",
+          "level": "A1",
+          "match": [
+            "snack"
+          ],
+          "en": "n. 零食"
+        },
+        {
+          "word": "frustrate",
+          "level": "B1",
+          "match": [
+            "frustrated",
+            "frustrating",
+            "frustration",
+            "frustrate"
+          ],
+          "en": "v. 使沮丧"
+        },
+        {
+          "word": "further",
+          "level": "B1",
+          "match": [
+            "further"
+          ],
+          "en": "adj./adv. 进一步的"
+        },
+        {
+          "word": "nightmare",
+          "level": "B1",
+          "match": [
+            "nightmare"
+          ],
+          "en": "n. 噩梦"
+        },
+        {
+          "word": "briefcase",
+          "level": "B1",
+          "match": [
+            "briefcase"
+          ],
+          "en": "n. 公文包"
+        },
+        {
+          "word": "arrangements",
+          "level": "B1",
+          "match": [
+            "arrangements"
+          ],
+          "en": "n. 安排"
+        },
+        {
+          "word": "evaluation",
+          "level": "B2",
+          "match": [
+            "evaluation"
+          ],
+          "en": "n. 评估"
+        },
+        {
+          "word": "purple",
+          "level": "A1",
+          "match": [
+            "purple"
+          ],
+          "en": "adj. 紫色的"
+        },
+        {
+          "word": "theory",
+          "level": "B1",
+          "match": [
+            "theory"
+          ],
+          "en": "n. 理论；说法"
+        },
+        {
+          "word": "encyclopedia",
+          "level": "B1",
+          "match": [
+            "encyclopedia"
+          ],
+          "en": "n. 百科全书"
+        },
+        {
+          "word": "battery",
+          "level": "A2",
+          "match": [
+            "battery"
+          ],
+          "en": "n. 电池"
+        },
+        {
+          "word": "prescription",
+          "level": "B2",
+          "match": [
+            "prescription"
+          ],
+          "en": "n. 处方"
+        },
+        {
+          "word": "constraint",
+          "level": "C1",
+          "match": [
+            "constraint"
+          ],
+          "en": "n. 限制；约束"
+        },
+        {
+          "word": "medicine",
+          "level": "B1",
+          "match": [
+            "medicine"
+          ],
+          "en": "n. 药"
+        },
+        {
+          "word": "tutorial",
+          "level": "B2",
+          "match": [
+            "tutorial"
+          ],
+          "en": "n. 教程"
+        },
+        {
+          "word": "consistency",
+          "level": "C1",
+          "match": [
+            "consistency"
+          ],
+          "en": "n. 一致性"
+        },
+        {
+          "word": "cream",
+          "level": "A1",
+          "match": [
+            "cream"
+          ],
+          "en": "n. 乳霜；奶油"
+        },
+        {
+          "word": "bias",
+          "level": "C1",
+          "match": [
+            "bias"
+          ],
+          "en": "n. 偏见；偏向"
+        }
+      ]
+    },
+    {
+      "group": "今日所学",
+      "words": [
+        {
+          "word": "brother",
+          "level": "A1",
+          "match": [
+            "brother"
+          ],
+          "en": "n. 兄弟"
+        },
+        {
+          "word": "feed sb",
+          "level": "A2",
+          "match": [
+            "feed"
+          ],
+          "en": "phr. 喂（某人/动物）"
+        },
+        {
+          "word": "go",
+          "level": "A1",
+          "match": [
+            "go"
+          ],
+          "en": "v. 去；走"
+        },
+        {
+          "word": "style",
+          "level": "B1",
+          "match": [
+            "style"
+          ],
+          "en": "n. 风格；方式"
+        },
+        {
+          "word": "mouth",
+          "level": "A1",
+          "match": [
+            "mouth"
+          ],
+          "en": "n. 嘴"
+        },
+        {
+          "word": "short",
+          "level": "A1",
+          "match": [
+            "short"
+          ],
+          "en": "adj. 短的"
+        }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {
+          "word": "weekend",
+          "level": "A2",
+          "match": [
+            "weekend"
+          ],
+          "en": "n. 周末"
+        },
+        {
+          "word": "soup",
+          "level": "A1",
+          "match": [
+            "soup"
+          ],
+          "en": "n. 汤"
+        },
+        {
+          "word": "dog",
+          "level": "A1",
+          "match": [
+            "dog"
+          ],
+          "en": "n. 狗"
+        },
+        {
+          "word": "vet",
+          "level": "B1",
+          "match": [
+            "vet"
+          ],
+          "en": "n. 兽医"
+        },
+        {
+          "word": "freezer",
+          "level": "A2",
+          "match": [
+            "freezer"
+          ],
+          "en": "n. 冷冻室"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-11-29",
+  "title": "The Weekend",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-11-29",
+  "added": "2026-11-29",
+  "tags": ["custom", "maimemo", "family"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 4.08,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-11-29/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×2 + 今日 6 词全覆盖（brother / feed sb / go / style / mouth / short）。会计事务所的 secretary Leo 和教语言的哥哥 Marcus 的周末——母亲的汤和理论、父亲的评估表与 1970 年代、冰箱里化掉的 cream、老百科当钥匙架、狗的两顿喂食，以及那支谁也没看的 tutorial。",
+      "keyWords": [
+        { "word": "theory", "en": "everyone in this family has one, and none of them has ever won" },
+        { "word": "evaluation", "en": "his bias was toward numbers, and the bias was toward the kind of weekend nobody could repeat" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes on Saturday morning" }
+      ]
+    }
+  }
+}
