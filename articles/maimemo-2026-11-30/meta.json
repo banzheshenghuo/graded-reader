@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-11-30",
+  "title": "The Blackout",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-11-30",
+  "added": "2026-11-30",
+  "tags": ["custom", "maimemo", "theatre"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 4.5,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-11-30/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×2 + 昨日 6 词全覆盖（go / mouth / feed sb / short / brother / style）。Halden Street 剧院的后台经理 Ruth 的联排夜——trust 的 secretary Mrs. Haldane 的抱怨理论、导演的评估表、冷藏柜里的 cream、旧剧场百科和紫色标签、以及那支还没看过的 tutorial。",
+      "keyWords": [
+        { "word": "theory", "en": "a play is kept by its crew and not by its actors, and Mrs. Haldane has been testing that on Ruth for eleven years" },
+        { "word": "bias", "en": "his bias was toward numbers; hers was toward the actor who came back the next season" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at six on rehearsal night" }
+      ]
+    }
+  }
+}

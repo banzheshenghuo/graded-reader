@@ -1,0 +1,51 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥2 次）",
+      "words": [
+        {"word": "secretary", "level": "B1", "match": ["secretary"], "note": "trust 派来的 Mrs. Haldane，从未来剧场看过一场戏", "en": "n. 秘书"},
+        {"word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨印刷机，再抱怨穿堂风，然后是她的髋", "en": "v. 抱怨"},
+        {"word": "refrigerator", "level": "A2", "match": ["refrigerator"], "note": "舞台下冷藏柜，联排夜要守住温度", "en": "n. 冰箱"},
+        {"word": "foreign", "level": "A2", "match": ["foreign", "embarrassed"], "note": "语言学校来的舞台经理，口音从不让 Ruth 泄气", "en": "adj. 外国的"},
+        {"word": "snack", "level": "A1", "match": ["snack"], "note": "自己抽屉里的零食，发给来早了的演员", "en": "n. 零食"},
+        {"word": "frustrate", "level": "B1", "match": ["frustrate", "frustrated", "frustration"], "note": "cue sheet 太小，谁都读不懂", "en": "v. 使沮丧"},
+        {"word": "further", "level": "B1", "match": ["further"], "note": "further changes / further down the page", "en": "adj./adv. 进一步的"},
+        {"word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "热联排夜冷藏柜坏了，安静的噩梦", "en": "n. 噩梦"},
+        {"word": "briefcase", "level": "B1", "match": ["briefcase"], "note": "新导演的公文包，坏拉链", "en": "n. 公文包"},
+        {"word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "每晚收尾都要重做一遍的安排", "en": "n. 安排"},
+        {"word": "evaluation", "level": "B2", "match": ["evaluation"], "note": "导演的评估表，他管它叫夜的评估", "en": "n. 评估"},
+        {"word": "purple", "level": "A1", "match": ["purple"], "note": "紫色文件夹/紫标记/紫台灯，她自己的标签", "en": "adj. 紫色的"},
+        {"word": "theory", "level": "B1", "match": ["theory"], "note": "a play is kept by its crew and not by its actors", "en": "n. 理论"},
+        {"word": "encyclopedia", "level": "B1", "match": ["encyclopedia"], "note": "剧场旧百科，两个日期错了也照信", "en": "n. 百科全书"},
+        {"word": "battery", "level": "A2", "match": ["battery"], "note": "对讲机电池每月一号换", "en": "n. 电池"},
+        {"word": "prescription", "level": "B2", "match": ["prescription"], "note": "两位演员的药物处方，收在紫色抽屉里", "en": "n. 处方"},
+        {"word": "constraint", "level": "C1", "match": ["constraint"], "note": "trust 没说出口的约束：钱", "en": "n. 限制"},
+        {"word": "medicine", "level": "B1", "match": ["medicine"], "note": "急救锡盒里的药，换过两次名字", "en": "n. 药"},
+        {"word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "trust 要求的视频教程，她还没看", "en": "n. 教程"},
+        {"word": "consistency", "level": "C1", "match": ["consistency"], "note": "七家场馆的一致性比演出本身更要紧", "en": "n. 一致性"},
+        {"word": "cream", "level": "A1", "match": ["cream"], "note": "冷藏柜里的 after-show cream", "en": "n. 乳霜"},
+        {"word": "bias", "level": "C1", "match": ["bias"], "note": "导演偏向数字，Ruth 偏向下季会回来的演员", "en": "n. 偏见"}
+      ]
+    },
+    {
+      "group": "昨日复现（11-29 学习 6 词全覆盖）",
+      "words": [
+        {"word": "go", "level": "A1", "match": ["go", "goes", "going", "went", "gone"], "note": "回家前把这一夜在脑子里过一遍", "en": "v. 去"},
+        {"word": "mouth", "level": "A1", "match": ["mouth"], "note": "导演念叨其他四百家时她学会闭上嘴", "en": "n. 嘴"},
+        {"word": "feed sb", "level": "A2", "match": ["feed", "feeds", "feeding", "fed"], "note": "从自己的抽屉喂演员", "en": "phr. 喂（某人）"},
+        {"word": "short", "level": "A1", "match": ["short"], "note": "one-woman show 只有一季", "en": "adj. 短的"},
+        {"word": "brother", "level": "A1", "match": ["brother"], "note": "舞台经理的哥哥每场首演都送花", "en": "n. 兄弟"},
+        {"word": "style", "level": "B1", "match": ["style"], "note": "导演难得夸她管后台的方式", "en": "n. 风格"}
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {"word": "theatre", "level": "B1", "match": ["theatre"], "note": "Halden Street 社区剧场", "en": "n. 剧场"},
+        {"word": "cue sheet", "level": "B2", "match": ["cue sheet"], "note": "太小太急，谁也读不懂", "en": "n. 提示表"},
+        {"word": "stagehand", "level": "B2", "match": ["stagehand"], "note": "tutorial 要教的那个新人", "en": "n. 舞台工"},
+        {"word": "blackout", "level": "B2", "match": ["blackout"], "note": "剧场术语，熄灯/断电", "en": "n. 断电；熄灯"}
+      ]
+    }
+  ]
+}
