@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-01",
+  "title": "The Cutting Room",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-01",
+  "added": "2026-12-01",
+  "tags": ["custom", "maimemo", "flower-shop"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 4.11,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-01/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Weaver 街花店的 Nell 的一个早晨——玫瑰桶和冷藏柜、连锁的 secretary Mrs. Bright 的抱怨理论、坐在窗边的外国学生、评估表上的 bias、柜台上那管治裂口的处方药膏，以及三个紫色标签。",
+      "keyWords": [
+        { "word": "arrangements", "en": "weddings were the arrangements that mattered, and she wrote them on paper" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at seven" },
+        { "word": "cream", "en": "the doctor wrote her a prescription for a cream, and she read the label for the plain words" }
+      ]
+    }
+  }
+}

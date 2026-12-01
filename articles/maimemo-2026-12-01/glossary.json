@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        {"word": "secretary", "level": "B1", "match": ["secretary"], "note": "连锁的 Mrs. Bright，从没在周六站过柜台", "en": "n. 秘书"},
+        {"word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨印刷机，再抱怨雨，然后是她的背", "en": "v. 抱怨"},
+        {"word": "refrigerator", "level": "A2", "match": ["refrigerator"], "note": "玫瑰和百合的冷藏柜，坏了整个周六就废了", "en": "n. 冰箱"},
+        {"word": "foreign", "level": "A2", "match": ["foreign"], "note": "街角语言学校的学生，来练英语", "en": "adj. 外国的"},
+        {"word": "snack", "level": "A1", "match": ["snack"], "note": "给学生的零食，午休也吃一份", "en": "n. 零食"},
+        {"word": "frustrate", "level": "B1", "match": ["frustrate", "frustrated"], "note": "订单表拒绝读不懂的名字", "en": "v. 使沮丧"},
+        {"word": "further", "level": "B1", "match": ["further"], "note": "further changes / further down the page", "en": "adj./adv. 进一步的"},
+        {"word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "周六早上冷藏柜坏了", "en": "n. 噩梦"},
+        {"word": "briefcase", "level": "B1", "match": ["briefcase"], "note": "连锁巡查员的公文包，上一个只待了四个月", "en": "n. 公文包"},
+        {"word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "婚礼的花艺布置 / 每天早上的收尾安排", "en": "n. 安排；布置"},
+        {"word": "evaluation", "level": "B2", "match": ["evaluation"], "note": "巡查员的评估表，他管它叫晨间标准", "en": "n. 评估"},
+        {"word": "purple", "level": "A1", "match": ["purple"], "note": "紫丝带标玫瑰页、百合桶、处方抽屉", "en": "adj. 紫色的"},
+        {"word": "theory", "level": "B1", "match": ["theory"], "note": "花店是靠常客撑起来的，不是靠橱窗", "en": "n. 理论"},
+        {"word": "encyclopedia", "level": "B1", "match": ["encyclopedia"], "note": "旧花卉百科，两处错了也照信", "en": "n. 百科全书"},
+        {"word": "battery", "level": "A2", "match": ["battery"], "note": "冷藏柜温度计电池，每月一号换", "en": "n. 电池"},
+        {"word": "prescription", "level": "B2", "match": ["prescription"], "note": "医生开的药膏处方，收在紫色抽屉里", "en": "n. 处方"},
+        {"word": "constraint", "level": "C1", "match": ["constraint"], "note": "连锁没说出口的约束：钱", "en": "n. 限制"},
+        {"word": "medicine", "level": "B1", "match": ["medicine"], "note": "治手腕的药，换过两次名字", "en": "n. 药"},
+        {"word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "连锁要求的视频教程，她还没看", "en": "n. 教程"},
+        {"word": "consistency", "level": "C1", "match": ["consistency"], "note": "四十家分店的一致性比花本身更要紧", "en": "n. 一致性"},
+        {"word": "cream", "level": "A1", "match": ["cream"], "note": "治手上裂口的药膏，收在电池抽屉旁", "en": "n. 乳霜"},
+        {"word": "bias", "level": "C1", "match": ["bias"], "note": "巡查员偏向数字，Nell 偏向下周六会回来的客人", "en": "n. 偏见"}
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {"word": "stem", "level": "B2", "match": ["stem"], "note": "剪花茎，判断它缺什么", "en": "n. 花茎"},
+        {"word": "bucket", "level": "B1", "match": ["bucket"], "note": "装玫瑰和百合的水桶", "en": "n. 桶"},
+        {"word": "bunch", "level": "B1", "match": ["bunch", "bunches"], "note": "一把花 / 卖出多少把", "en": "n. 束"},
+        {"word": "cutting room", "level": "B2", "match": ["cutting room"], "note": "花店后间的剪花间", "en": "n. 剪花间"}
+      ]
+    }
+  ]
+}
