@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "name": "数据中心与设施",
+      "words": [
+        { "word": "data center", "level": "B2", "match": ["data center", "data centers"], "en": "a building full of computers that store and process information", "note": "三版均有" },
+        { "word": "facility", "level": "B2", "match": ["facility", "facilities"], "en": "a building or place built for a special purpose", "note": "仅 high" },
+        { "word": "computing", "level": "B2", "match": ["computing"], "en": "the work of using computers", "note": "mid/high" },
+        { "word": "grid", "level": "C1", "match": ["grid", "grids"], "en": "the network of wires that carries electricity", "note": "mid/high" },
+        { "word": "utility", "level": "C1", "match": ["utility", "utilities"], "en": "a company that supplies power, water or gas", "note": "仅 high" }
+      ]
+    },
+    {
+      "name": "废弃与清理",
+      "words": [
+        { "word": "obsolete", "level": "B2", "match": ["obsolete"], "en": "old and no longer useful", "note": "mid/high（主题词）" },
+        { "word": "cleanup", "level": "C1", "match": ["cleanup"], "en": "the work of removing dirt or fixing a site", "note": "mid/high" },
+        { "word": "decommission", "level": "C1", "match": ["decommission", "decommissioning"], "en": "to officially stop using a building or machine", "note": "仅 high" },
+        { "word": "demolition", "level": "B2", "match": ["demolition"], "en": "the act of pulling a building down", "note": "仅 high" },
+        { "word": "tear down", "level": "B2", "match": ["tear it down", "torn down", "tearing down"], "en": "to pull a building down", "note": "mid/high" },
+        { "word": "remediation", "level": "C1", "match": ["remediation"], "en": "the work of cleaning up a damaged site", "note": "仅 high" },
+        { "word": "salvage", "level": "B2", "match": ["salvage", "scrap value"], "en": "saving parts of something to sell or use again", "note": "仅 high" }
+      ]
+    },
+    {
+      "name": "钱与责任",
+      "words": [
+        { "word": "stranded asset", "level": "C1", "match": ["stranded assets", "stranded asset", "left with no use"], "en": "property that can no longer be used or sold easily", "note": "mid/high" },
+        { "word": "taxpayer", "level": "C1", "match": ["taxpayer", "taxpayers"], "en": "an ordinary person who pays tax", "note": "mid/high" },
+        { "word": "liability", "level": "B2", "match": ["liability", "liabilities"], "en": "a cost or duty you are responsible for", "note": "仅 high" },
+        { "word": "revenue", "level": "B2", "match": ["revenue"], "en": "money that comes in from tax or sales", "note": "仅 high" },
+        { "word": "incentive", "level": "B2", "match": ["incentive", "incentives"], "en": "something that makes you want to act", "note": "仅 high" },
+        { "word": "bond", "level": "B2", "match": ["bond"], "en": "money held as a promise to pay for something later", "note": "mid/high" }
+      ]
+    },
+    {
+      "name": "法规与社区",
+      "words": [
+        { "word": "ordinance", "level": "B2", "match": ["ordinance"], "en": "a local law made by a town or city", "note": "仅 high" },
+        { "word": "moratorium", "level": "C1", "match": ["moratorium"], "en": "a temporary stop on some activity", "note": "仅 high" },
+        { "word": "county", "level": "B2", "match": ["county"], "en": "a local area of a state", "note": "mid/high" },
+        { "word": "mayor", "level": "B2", "match": ["mayor"], "en": "the head of a city government", "note": "mid/high" },
+        { "word": "supervisor", "level": "C1", "match": ["supervisor", "supervisors"], "en": "an elected member of a local board", "note": "仅 high" }
+      ]
+    }
+  ]
+}
