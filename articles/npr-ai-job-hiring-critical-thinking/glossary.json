@@ -1,0 +1,41 @@
+{
+  "groups": [
+    {
+      "name": "技能与能力",
+      "words": [
+        { "word": "critical thinking", "level": "B2", "match": ["critical thinking", "critical-thinking", "clear thinking", "think critically", "think clearly"], "en": "the ability to judge and reason carefully", "note": "三版均有（主题词）" },
+        { "word": "communication", "level": "B1", "match": ["communication", "communicate"], "en": "the ability to share ideas clearly", "note": "三版均有" },
+        { "word": "civil discourse", "level": "C1", "match": ["civil discourse", "talk calmly about a hard topic", "calm talk about hard topics", "talk in a calm way about a hard topic"], "en": "polite talk about an issue even when you disagree", "note": "三版均有（主题词）" },
+        { "word": "adapt", "level": "B2", "match": ["adapt"], "en": "to change to fit new conditions", "note": "三版均有" },
+        { "word": "judgment", "level": "B2", "match": ["judgment"], "en": "the ability to make good decisions", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "招聘与工作",
+      "words": [
+        { "word": "employer", "level": "A2", "match": ["employer", "employers"], "en": "a company or person that hires workers", "note": "三版均有" },
+        { "word": "entry-level", "level": "B1", "match": ["entry-level", "first-time", "new hires"], "en": "the lowest level of a job, for new workers", "note": "三版均有" },
+        { "word": "hiring", "level": "B2", "match": ["hiring", "hire", "hires"], "en": "the act of giving someone a job", "note": "三版均有" },
+        { "word": "poll", "level": "C1", "match": ["poll", "survey"], "en": "a study that asks many people the same questions", "note": "三版均有（low/mid/high 多用 survey）" }
+      ]
+    },
+    {
+      "name": "教育与社会",
+      "words": [
+        { "word": "college degree", "level": "A2", "match": ["college degree", "college education", "a degree"], "en": "a certificate you earn after finishing university study", "note": "三版均有" },
+        { "word": "higher education", "level": "B1", "match": ["higher education"], "en": "study after high school, such as at a college", "note": "三版均有" },
+        { "word": "confidence", "level": "B2", "match": ["confidence", "belief", "faith"], "en": "the feeling that you can trust something", "note": "三版均有" },
+        { "word": "compromise", "level": "C1", "match": ["compromise", "middle ground"], "en": "an agreement where each side gives up a little", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "报告用语",
+      "words": [
+        { "word": "durable", "level": "B2", "match": ["durable", "lasting"], "en": "strong and able to last a long time", "note": "三版均有" },
+        { "word": "sector", "level": "B2", "match": ["sector", "field", "fields"], "en": "one part of the economy or job market", "note": "三版均有" },
+        { "word": "workforce", "level": "B2", "match": ["workforce"], "en": "all the people who work in a company or country", "note": "仅 high" },
+        { "word": "phenomenon", "level": "B2", "match": ["phenomenon", "result"], "en": "a fact or event that can be seen", "note": "仅 high" }
+      ]
+    }
+  ]
+}

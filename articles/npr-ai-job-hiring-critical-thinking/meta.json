@@ -1,0 +1,34 @@
+{
+  "slug": "npr-ai-job-hiring-critical-thinking",
+  "title": "Job Hunting? Employers Prefer Critical-Thinking Skills to AI Chops",
+  "source": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-6058061",
+  "author": "NPR",
+  "date": "2026-12-02",
+  "added": "2026-12-03",
+  "tags": ["business", "AI", "jobs"],
+  "keyWords": ["critical thinking", "civil discourse", "entry-level hire", "employer", "hiring", "college degree"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.9,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-ai-job-hiring-critical-thinking/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.5,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-ai-job-hiring-critical-thinking/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 5.5,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-ai-job-hiring-critical-thinking/high.mp3"
+    }
+  }
+}
