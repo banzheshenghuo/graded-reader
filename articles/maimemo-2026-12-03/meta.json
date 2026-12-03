@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-03",
+  "title": "The Spoke Wrench",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-03",
+  "added": "2026-12-03",
+  "tags": ["custom", "maimemo", "repair-shop"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.83,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-03/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Mill Lane 自行车修理铺的 Otis——后间小冰箱和工作灯里的电池、连锁的 secretary Mrs. Pollard 的抱怨理论、坐在凳子上的交换生、评估表上的 bias、油和冷水弄出的裂口与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "encyclopedia", "en": "older than the shop and wrong about two of its diagrams, and he trusted it anyway" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at seven" },
+        { "word": "bias", "en": "his bias was toward numbers; Otis's was toward the customer who came back with the same bicycle" }
+      ]
+    }
+  }
+}
