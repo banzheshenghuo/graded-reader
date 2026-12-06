@@ -1,0 +1,34 @@
+{
+  "slug": "npr-235-stock-trading",
+  "title": "Stocks Can Now Trade Nearly Around the Clock. Not Many Are Happy",
+  "source": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-6064919",
+  "author": "NPR",
+  "date": "2026-12-06",
+  "added": "2026-12-06",
+  "tags": ["finance", "markets", "trading"],
+  "keyWords": ["23/5 trading", "stock exchange", "off-market hours", "volatility", "institutional investor", "mutual fund"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.4,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-235-stock-trading/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.0,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-235-stock-trading/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 5.8,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-235-stock-trading/high.mp3"
+    }
+  }
+}

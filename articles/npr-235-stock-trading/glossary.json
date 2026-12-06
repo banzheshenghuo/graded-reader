@@ -1,0 +1,41 @@
+{
+  "groups": [
+    {
+      "name": "交易与市场",
+      "words": [
+        { "word": "trading", "level": "B2", "match": ["trading", "buying and selling"], "en": "the act of buying and selling shares", "note": "三版均有（low/mid/high 多用 buying and selling）" },
+        { "word": "stock", "level": "B2", "match": ["stock", "stocks", "share", "shares"], "en": "a small part of a company you can buy", "note": "三版均有" },
+        { "word": "investor", "level": "B2", "match": ["investor", "investors", "player", "players", "trader", "traders"], "en": "a person who puts money into the market", "note": "三版均有" },
+        { "word": "exchange", "level": "B2", "match": ["exchange", "exchanges"], "en": "a market where shares are bought and sold", "note": "三版均有" },
+        { "word": "off-market hours", "level": "C1", "match": ["off-market hours", "off hours", "overnight hours"], "en": "times outside the normal open and close of the market", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "风险与波动",
+      "words": [
+        { "word": "volatile", "level": "B2", "match": ["volatile"], "en": "changing quickly and often, hard to predict", "note": "三版均有" },
+        { "word": "magnify", "level": "C2", "match": ["magnified", "move more"], "en": "to make something bigger", "note": "仅 high（其他版用 move more）" },
+        { "word": "geopolitical", "level": "C1", "match": ["geopolitical"], "en": "about politics between countries", "note": "三版均有" },
+        { "word": "sentiment", "level": "C1", "match": ["sentiment", "how people feel"], "en": "the general feeling of investors", "note": "mid/high" },
+        { "word": "institutional investor", "level": "C1", "match": ["institutional investor", "institutional players", "big institutional players"], "en": "a large fund or firm that invests, not a person", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "机构与账户",
+      "words": [
+        { "word": "mutual fund", "level": "C1", "match": ["mutual fund", "mutual funds", "a kind of money pool"], "en": "a pool of money from many people used to buy shares", "note": "三版均有" },
+        { "word": "401(k)", "level": "C1", "match": ["401(k)", "401(k)s"], "en": "a retirement saving plan offered by U.S. employers", "note": "三版均有" },
+        { "word": "portfolio", "level": "C1", "match": ["portfolio"], "en": "all the investments a person or fund holds", "note": "仅 high" },
+        { "word": "regulator", "level": "C1", "match": ["regulators"], "en": "an official who checks that rules are followed", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "替代市场",
+      "words": [
+        { "word": "crypto", "level": "B2", "match": ["crypto"], "en": "digital money like bitcoin", "note": "三版均有（low 保留）" },
+        { "word": "prediction market", "level": "C1", "match": ["prediction market", "prediction markets"], "en": "a market where people bet on future events", "note": "三版均有" },
+        { "word": "algorithm", "level": "B2", "match": ["algorithm", "algorithms"], "en": "a set of steps a computer follows automatically", "note": "三版均有" }
+      ]
+    }
+  ]
+}
