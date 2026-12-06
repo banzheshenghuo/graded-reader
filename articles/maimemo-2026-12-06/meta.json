@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-06",
+  "title": "The Morning Grind",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-06",
+  "added": "2026-12-06",
+  "tags": ["custom", "maimemo", "cafe"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.9,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-06/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Lark Street 咖啡馆的 Imogen 的一天——冷藏牛奶的冰箱、收银机里的电池、连锁的 secretary Mrs. Hall 的抱怨理论、坐在窗边的交换生、评估表上的 bias、热水和清洁剂弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at six" },
+        { "word": "encyclopedia", "en": "older than the café and wrong about two of its brews, and she trusted it anyway" },
+        { "word": "bias", "en": "his bias was toward numbers; hers was toward the customer who came back with the same order" }
+      ]
+    }
+  }
+}
