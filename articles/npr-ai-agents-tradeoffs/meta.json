@@ -1,0 +1,34 @@
+{
+  "slug": "npr-ai-agents-tradeoffs",
+  "title": "AI Agents Can Save You Money — But This Is What You Give Up",
+  "source": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-6037745",
+  "author": "NPR",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "tags": ["AI", "privacy", "consumer tech"],
+  "keyWords": ["AI agent", "privacy", "personal data", "subscription", "trust", "credit card"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.8,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-ai-agents-tradeoffs/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.8,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-ai-agents-tradeoffs/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 6.8,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-ai-agents-tradeoffs/high.mp3"
+    }
+  }
+}

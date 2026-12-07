@@ -1,0 +1,36 @@
+{
+  "groups": [
+    {
+      "name": "AI 与代理",
+      "words": [
+        { "word": "AI agent", "level": "B2", "match": ["AI agent", "AI agents", "agent", "agents"], "en": "a computer program that does tasks for you on its own", "note": "三版均有（主题词）" },
+        { "word": "tool", "level": "A2", "match": ["tool", "tools"], "en": "something you use to do a job", "note": "三版均有（helper 的替代）" }
+      ]
+    },
+    {
+      "name": "隐私与数据",
+      "words": [
+        { "word": "privacy", "level": "B2", "match": ["privacy", "private life", "private matters", "private information"], "en": "keeping your personal life secret", "note": "三版均有（主题词）" },
+        { "word": "data", "level": "A2", "match": ["data"], "en": "facts and information", "note": "三版均有" },
+        { "word": "inbox", "level": "C1", "match": ["inbox", "email box"], "en": "the place where new email arrives", "note": "三版均有" },
+        { "word": "login", "level": "C1", "match": ["login", "login information"], "en": "the name and password you use to enter an account", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "消费与省钱",
+      "words": [
+        { "word": "subscription", "level": "C1", "match": ["subscription", "subscriptions", "service", "services"], "en": "a service you pay for again and again", "note": "三版均有" },
+        { "word": "refund", "level": "B2", "match": ["refund"], "en": "money given back to you", "note": "三版均有" },
+        { "word": "budget", "level": "B2", "match": ["budget"], "en": "a plan for how much money to spend", "note": "三版均有" },
+        { "word": "checkout", "level": "B2", "match": ["checkout"], "en": "the final step of paying when shopping online", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "信任与机构",
+      "words": [
+        { "word": "trust", "level": "B2", "match": ["trust", "belief"], "en": "the feeling that you can rely on someone", "note": "三版均有" },
+        { "word": "sensitive", "level": "B2", "match": ["sensitive", "private"], "en": "needing to be kept secret", "note": "三版均有" }
+      ]
+    }
+  ]
+}
