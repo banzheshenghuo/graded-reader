@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-07",
+  "title": "The Waiting Room",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-07",
+  "added": "2026-12-07",
+  "tags": ["custom", "maimemo", "pet-shop"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.13,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-07/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Ash Row 宠物店的 Dov 的一天——后间冰箱里的宠物食品和兽医箱、收银机里的电池、连锁的 secretary Mrs. Ines 的抱怨理论、来给兔子买零食的交换生、评估表上的 bias、湿笼子和冷早晨弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "prescription", "en": "a prescription and a nervous cat were the only two things nobody was allowed to touch" },
+        { "word": "encyclopedia", "en": "older than the shop and wrong about two of its breeds, and he trusted it anyway" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at seven" }
+      ]
+    }
+  }
+}
