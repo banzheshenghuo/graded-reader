@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-08",
+  "title": "The Second Chair",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-08",
+  "added": "2026-12-08",
+  "tags": ["custom", "maimemo", "barber"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 2.57,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-08/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Foundry Street 理发店 Elias 的一天——两张椅子、后间冰箱里的饮料和毛巾、收音机里的电池、连锁的 secretary Mrs. Cora 的抱怨理论、坐在椅子上练英语的交换生、评估表上的 bias、热水和肥皂弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "cream", "en": "the shaving cream on the shelf and the doctor's cream on his hands, two different creams in one shop" },
+        { "word": "encyclopedia", "en": "older than the shop and wrong about two of its styles, and he trusted it anyway" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at eight" }
+      ]
+    }
+  }
+}
