@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "name": "核能与反应堆",
+      "words": [
+        { "word": "nuclear reactor", "level": "B2", "match": ["nuclear reactor", "reactor", "reactors", "nuclear power plant", "power plant", "plant", "unit", "units"], "en": "a machine that makes power by splitting atoms", "note": "三版均有（主题词，low/mid/high 多用 plant/unit）" },
+        { "word": "sodium", "level": "B2", "match": ["sodium", "liquid sodium", "liquid metal"], "en": "a soft silver metal, used here to cool the core", "note": "三版均有" },
+        { "word": "meltdown", "level": "C1", "match": ["meltdown", "meltdowns", "accident"], "en": "a serious nuclear accident when the core overheats", "note": "三版均有" },
+        { "word": "criticality", "level": "C2", "match": ["criticality", "reached criticality"], "en": "the moment a reactor starts its chain reaction", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "公司与资金",
+      "words": [
+        { "word": "startup", "level": "B2", "match": ["startup", "startups", "new nuclear companies", "new companies"], "en": "a new, young company", "note": "三版均有" },
+        { "word": "founder", "level": "B2", "match": ["founder", "founders", "cofounder"], "en": "a person who started a company", "note": "三版均有" },
+        { "word": "investment", "level": "B2", "match": ["investment", "investing"], "en": "money put into a business to make more", "note": "三版均有" },
+        { "word": "cost overrun", "level": "C1", "match": ["cost overrun", "overrun", "overruns"], "en": "spending more than the planned budget", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "电力与经济",
+      "words": [
+        { "word": "data center", "level": "B2", "match": ["data center", "data centers"], "en": "a building full of computers that need lots of power", "note": "三版均有" },
+        { "word": "economies of scale", "level": "C1", "match": ["economies of scale", "scale"], "en": "saving money by making things very large", "note": "三版均有" },
+        { "word": "assembly line", "level": "C1", "match": ["assembly line", "factory line"], "en": "a row of machines and workers that build products step by step", "note": "三版均有" },
+        { "word": "modular", "level": "C1", "match": ["modular", "modular design"], "en": "built from separate parts that fit together", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "监管与安全",
+      "words": [
+        { "word": "regulator", "level": "C1", "match": ["regulator", "regulators"], "en": "an official who checks that rules are followed", "note": "三版均有" },
+        { "word": "advocate", "level": "C1", "match": ["advocate", "advocates", "supporter", "supporters"], "en": "a person who speaks up for a cause", "note": "三版均有（supporter 替代）" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "npr-small-modular-reactor",
+  "title": "Inside One Company's Plans to Mass-Produce Nuclear Power",
+  "source": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-5980439",
+  "author": "NPR",
+  "date": "2026-12-08",
+  "added": "2026-12-08",
+  "tags": ["technology", "nuclear energy", "data centers"],
+  "keyWords": ["nuclear reactor", "small modular reactor", "data center", "sodium cooling", "meltdown", "economies of scale"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.7,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-small-modular-reactor/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.7,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-small-modular-reactor/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.7,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-small-modular-reactor/high.mp3"
+    }
+  }
+}
