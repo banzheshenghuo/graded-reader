@@ -1,0 +1,251 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        {
+          "word": "secretary",
+          "level": "B1",
+          "match": [
+            "secretary"
+          ],
+          "note": "连锁的 Mrs. Pell，从没在周六进过验光室",
+          "en": "n. 秘书"
+        },
+        {
+          "word": "complain",
+          "level": "B1",
+          "match": [
+            "complain",
+            "complained"
+          ],
+          "note": "先抱怨打印纸，再抱怨雨，然后是髋",
+          "en": "v. 抱怨"
+        },
+        {
+          "word": "refrigerator",
+          "level": "A2",
+          "match": [
+            "refrigerator"
+          ],
+          "note": "后间冷藏眼药水和清洁液",
+          "en": "n. 冰箱"
+        },
+        {
+          "word": "foreign",
+          "level": "A2",
+          "match": [
+            "foreign"
+          ],
+          "note": "来调镜架的交换生",
+          "en": "adj. 外国的"
+        },
+        {
+          "word": "snack",
+          "level": "A1",
+          "match": [
+            "snack"
+          ],
+          "note": "给学生一份，铁盒里留一份",
+          "en": "n. 零食"
+        },
+        {
+          "word": "frustrate",
+          "level": "B1",
+          "match": [
+            "frustrate",
+            "frustrated"
+          ],
+          "note": "订单表读不懂名字",
+          "en": "v. 使沮丧"
+        },
+        {
+          "word": "further",
+          "level": "B1",
+          "match": [
+            "further"
+          ],
+          "note": "further changes / further down the page",
+          "en": "adj./adv. 进一步的"
+        },
+        {
+          "word": "nightmare",
+          "level": "B1",
+          "match": [
+            "nightmare"
+          ],
+          "note": "热周六冰箱坏掉",
+          "en": "n. 噩梦"
+        },
+        {
+          "word": "briefcase",
+          "level": "B1",
+          "match": [
+            "briefcase"
+          ],
+          "note": "连锁巡查员的公文包",
+          "en": "n. 公文包"
+        },
+        {
+          "word": "arrangements",
+          "level": "B1",
+          "match": [
+            "arrangements"
+          ],
+          "note": "每天早上的小安排",
+          "en": "n. 安排"
+        },
+        {
+          "word": "evaluation",
+          "level": "B2",
+          "match": [
+            "evaluation"
+          ],
+          "note": "评估表，他管它叫晨间标准",
+          "en": "n. 评估"
+        },
+        {
+          "word": "purple",
+          "level": "A1",
+          "match": [
+            "purple"
+          ],
+          "note": "紫布标镜架架、紫标记验光单铁盒、紫绳系小螺丝抽屉",
+          "en": "adj. 紫色的"
+        },
+        {
+          "word": "theory",
+          "level": "B1",
+          "match": [
+            "theory"
+          ],
+          "note": "眼镜店是靠常客撑起来的，不是靠橱窗",
+          "en": "n. 理论"
+        },
+        {
+          "word": "encyclopedia",
+          "level": "B1",
+          "match": [
+            "encyclopedia"
+          ],
+          "note": "旧光学百科，两种镜片写错了也照信",
+          "en": "n. 百科全书"
+        },
+        {
+          "word": "battery",
+          "level": "A2",
+          "match": [
+            "battery"
+          ],
+          "note": "试镜架小灯的电池，每月一号换",
+          "en": "n. 电池"
+        },
+        {
+          "word": "prescription",
+          "level": "B2",
+          "match": [
+            "prescription"
+          ],
+          "note": "验光单，本行最本色的用法",
+          "en": "n. 处方；验光单"
+        },
+        {
+          "word": "constraint",
+          "level": "C1",
+          "match": [
+            "constraint"
+          ],
+          "note": "连锁没说出口的约束：钱",
+          "en": "n. 限制"
+        },
+        {
+          "word": "medicine",
+          "level": "B1",
+          "match": [
+            "medicine"
+          ],
+          "note": "眼药，换过两次名字",
+          "en": "n. 药"
+        },
+        {
+          "word": "tutorial",
+          "level": "B2",
+          "match": [
+            "tutorial"
+          ],
+          "note": "连锁要求的视频教程，她还没看",
+          "en": "n. 教程"
+        },
+        {
+          "word": "consistency",
+          "level": "C1",
+          "match": [
+            "consistency"
+          ],
+          "note": "四十家分店的一致性比眼镜本身更要紧",
+          "en": "n. 一致性"
+        },
+        {
+          "word": "cream",
+          "level": "A1",
+          "match": [
+            "cream"
+          ],
+          "note": "治清洁液和冷风弄裂的手的药膏",
+          "en": "n. 乳霜"
+        },
+        {
+          "word": "bias",
+          "level": "C1",
+          "match": [
+            "bias"
+          ],
+          "note": "巡查员偏向数字，Vera 偏向第二年拿同一张验光单回来的人",
+          "en": "n. 偏见"
+        }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {
+          "word": "optician",
+          "level": "B2",
+          "match": [
+            "optician"
+          ],
+          "note": "眼镜店，这条街的老招牌",
+          "en": "n. 眼镜商；验光师"
+        },
+        {
+          "word": "frame",
+          "level": "B1",
+          "match": [
+            "frame",
+            "frames"
+          ],
+          "note": "镜架，架子上和客人鼻梁上",
+          "en": "n. 镜架"
+        },
+        {
+          "word": "lens",
+          "level": "B2",
+          "match": [
+            "lens"
+          ],
+          "note": "百科里写错的两种镜片",
+          "en": "n. 镜片"
+        },
+        {
+          "word": "screw",
+          "level": "B2",
+          "match": [
+            "screw"
+          ],
+          "note": "装镜架的小螺丝",
+          "en": "n. 螺丝"
+        }
+      ]
+    }
+  ]
+}

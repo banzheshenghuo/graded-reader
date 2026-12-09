@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-09",
+  "title": "The Trial Frame",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-09",
+  "added": "2026-12-09",
+  "tags": ["custom", "maimemo", "optician"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.07,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-09/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Beacon 街眼镜店 Vera 的一天——试镜架上的小灯和电池、后间冰箱里的眼药水和清洁液、连锁的 secretary Mrs. Pell 的抱怨理论、来调眼镜的交换生、评估表上的 bias、清洁液和冷风弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "prescription", "en": "people who had never written a prescription by hand, updating the chain's list" },
+        { "word": "encyclopedia", "en": "older than the shop and wrong about two of its lens types, and she trusted it anyway" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at nine" }
+      ]
+    }
+  }
+}
