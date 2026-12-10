@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-10",
+  "title": "The Gate Keys",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "tags": ["custom", "maimemo", "school"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 4.17,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-10/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。St Alban's 小学的校工 Bernard 的一天——校门、锅炉、教师休息室的冰箱、报警面板里的电池、academy trust 的 secretary Mrs. Rowe 的抱怨理论、来办公室领零食的移民家长、评估表上的 bias、冷水弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "theory", "en": "a school is kept by its caretaker and not its head, and Mrs. Rowe has been testing that for seven years" },
+        { "word": "bias", "en": "his bias was toward numbers; Bernard's was toward the job nobody saw because it never needed doing twice" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at six" }
+      ]
+    }
+  }
+}
