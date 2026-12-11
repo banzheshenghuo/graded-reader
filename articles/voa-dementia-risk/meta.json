@@ -1,0 +1,34 @@
+{
+  "slug": "voa-dementia-risk",
+  "title": "How to Lower Your Risk of Dementia Starting in Middle Age",
+  "source": "VOA Learning English",
+  "sourceUrl": "https://learningenglish.voanews.com/a/how-to-lower-your-risk-of-dementia-starting-in-middle-age/7937612.html",
+  "author": "VOA Learning English",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "tags": ["neuroscience", "health", "brain"],
+  "keyWords": ["dementia", "Alzheimer's", "cognitive", "blood pressure", "vascular", "APOE4"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.8,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/voa-dementia-risk/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.8,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/voa-dementia-risk/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.6,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/voa-dementia-risk/high.mp3"
+    }
+  }
+}

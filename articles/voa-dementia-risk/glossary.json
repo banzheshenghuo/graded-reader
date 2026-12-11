@@ -1,0 +1,33 @@
+{
+  "groups": [
+    {
+      "name": "脑与失智",
+      "words": [
+        { "word": "dementia", "level": "B2", "match": ["dementia", "memory loss"], "en": "a brain illness that slowly harms memory and thinking", "note": "三版均有（low/mid 多用 memory loss）" },
+        { "word": "Alzheimer's", "level": "B2", "match": ["Alzheimer's"], "en": "the most common form of dementia", "note": "三版均有" },
+        { "word": "cognitive", "level": "C1", "match": ["cognitive", "thinking skills", "thinking abilities"], "en": "relating to thinking and understanding", "note": "三版均有" },
+        { "word": "vascular dementia", "level": "C1", "match": ["vascular dementia", "vascular memory loss", "heart disease"], "en": "dementia caused by poor blood flow to the brain", "note": "三版均有" },
+        { "word": "stroke", "level": "B2", "match": ["stroke", "strokes"], "en": "a sudden injury when blood stops reaching part of the brain", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "风险与预防",
+      "words": [
+        { "word": "risk", "level": "B1", "match": ["risk", "risks"], "en": "the chance that something bad will happen", "note": "三版均有" },
+        { "word": "blood pressure", "level": "B1", "match": ["blood pressure"], "en": "the force of blood pushing through your body", "note": "三版均有" },
+        { "word": "obese", "level": "B2", "match": ["obese", "obesity", "too heavy", "very overweight"], "en": "extremely overweight", "note": "三版均有" },
+        { "word": "diabetes", "level": "B2", "match": ["diabetes"], "en": "a disease where the body has too much sugar in the blood", "note": "三版均有" },
+        { "word": "inherit", "level": "B2", "match": ["inherit", "get a gene", "gene"], "en": "to get a trait from your parents", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "研究与人群",
+      "words": [
+        { "word": "study", "level": "A1", "match": ["study", "research"], "en": "careful work to learn new facts", "note": "三版均有" },
+        { "word": "aging", "level": "B2", "match": ["aging", "getting older"], "en": "the process of growing older", "note": "三版均有" },
+        { "word": "lifetime", "level": "B2", "match": ["lifetime", "life"], "en": "the whole time a person is alive", "note": "三版均有" },
+        { "word": "hearing loss", "level": "B2", "match": ["hearing loss", "hearing aids", "trouble hearing"], "en": "the loss of the ability to hear well", "note": "三版均有" }
+      ]
+    }
+  ]
+}
