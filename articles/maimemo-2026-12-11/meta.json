@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-11",
+  "title": "The Late Return",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-11",
+  "added": "2026-12-11",
+  "tags": ["custom", "maimemo", "library"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.7,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-11/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Mill Lane 图书馆的 Tomas 的一天——借书台、日期章里的电池、后间冰箱、trust 的 secretary Mrs. Kaur 的抱怨理论、儿童角旁练英语的移民家长、评估表上的 bias、干燥纸张弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "encyclopedia", "en": "older than the building and wrong about two of its pages, and he trusted it anyway" },
+        { "word": "bias", "en": "his bias was toward numbers; Tomas's was toward the reader who came back for the same title" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at ten" }
+      ]
+    }
+  }
+}
