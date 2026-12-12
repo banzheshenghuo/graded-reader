@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-12",
+  "title": "The Watch Room",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-12",
+  "added": "2026-12-12",
+  "tags": ["custom", "maimemo", "fire-station"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.41,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-12/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Cross Street 消防站值班室 Dermot 的一个班——三台消防车、装备室、厨房冰箱和汽油电台里的电池、地区服务局的 secretary Mrs. Vane 的抱怨理论、来练英语的护生、评估表上的 bias、热水和冷院子弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "bias", "en": "his bias was toward numbers; Dermot's was toward the shift where nothing happened at all" },
+        { "word": "encyclopedia", "en": "older than the station and wrong about two of its drills, and he trusted it anyway" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at eight" }
+      ]
+    }
+  }
+}
