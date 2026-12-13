@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-13",
+  "title": "The Last Pair",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-13",
+  "added": "2026-12-13",
+  "tags": ["custom", "maimemo", "cobbler"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.63,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-13/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Cabinet Street 修鞋铺的 Piet 的一天——工作凳、抛光灯里的电池、后间小冰箱、连锁的 secretary Mrs. Nolan 的抱怨理论、坐在凳子上练英语的交换生、评估表上的 bias、蜡和冷水弄裂的手与那管处方药膏（外加架子上真正的鞋油），以及三处紫色标记。",
+      "keyWords": [
+        { "word": "cream", "en": "the shoe cream on the shelf and the doctor's cream for his hands, the same word twice in one shop" },
+        { "word": "encyclopedia", "en": "older than the shop and wrong about two of its glues, and he trusted it anyway" },
+        { "word": "bias", "en": "his bias was toward numbers; Piet's was toward the customer who brought back the same pair" }
+      ]
+    }
+  }
+}
