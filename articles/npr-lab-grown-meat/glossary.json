@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "实验室肉",
+      "words": [
+        { "word": "cultivated meat", "level": "C1", "match": ["cultivated meat", "lab-grown meat", "lab meat", "cultivated", "lab-grown"], "en": "meat grown from cells in a lab, not from a killed animal", "note": "三版均有（主题词）" },
+        { "word": "cell", "level": "B2", "match": ["cell", "cells"], "en": "the smallest living part of an animal or plant", "note": "三版均有" },
+        { "word": "protein", "level": "B2", "match": ["protein", "proteins"], "en": "a nutrient that builds muscle and body tissue", "note": "三版均有" },
+        { "word": "bioreactor", "level": "C1", "match": ["bioreactor", "bioreactors", "container", "containers"], "en": "a big tank where living cells are grown", "note": "三版均有" },
+        { "word": "slaughter", "level": "B2", "match": ["slaughter", "slaughtered", "killed"], "en": "to kill an animal for food", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "健康与环境",
+      "words": [
+        { "word": "nutrition", "level": "B2", "match": ["nutrition", "nutritional", "health value"], "en": "the food value that keeps you healthy", "note": "三版均有" },
+        { "word": "greenhouse gases", "level": "B2", "match": ["greenhouse gases", "gases that warm the earth"], "en": "gases that trap heat and warm the planet", "note": "三版均有" },
+        { "word": "conventional", "level": "B2", "match": ["conventional", "normal"], "en": "the usual or traditional kind", "note": "三版均有" },
+        { "word": "sustainable", "level": "B2", "match": ["sustainable", "last"], "en": "able to continue without harming the future", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "农业与监管",
+      "words": [
+        { "word": "livestock", "level": "B2", "match": ["livestock", "farm-animal"], "en": "animals raised on a farm for food", "note": "三版均有" },
+        { "word": "antibiotic", "level": "C1", "match": ["antibiotic", "antibiotics", "drugs"], "en": "a medicine that fights bacteria", "note": "三版均有" },
+        { "word": "agriculture", "level": "B2", "match": ["agriculture", "farming", "farm"], "en": "the work of growing food and raising animals", "note": "三版均有" },
+        { "word": "Food and Drug Administration", "level": "C1", "match": ["Food and Drug Administration", "FDA"], "en": "the U.S. agency that checks food and medicine safety", "note": "三版均有" }
+      ]
+    }
+  ]
+}

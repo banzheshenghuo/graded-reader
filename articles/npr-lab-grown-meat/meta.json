@@ -1,0 +1,34 @@
+{
+  "slug": "npr-lab-grown-meat",
+  "title": "Meat Grown from Animal Cells Is Showing Up on Menus. What Is It?",
+  "source": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-6071930",
+  "author": "NPR",
+  "date": "2026-12-14",
+  "added": "2026-12-14",
+  "tags": ["science", "food tech", "biotech"],
+  "keyWords": ["cultivated meat", "lab-grown", "bioreactor", "cell culture", "greenhouse gases", "Food and Drug Administration"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.3,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-lab-grown-meat/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.7,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-lab-grown-meat/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.7,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-lab-grown-meat/high.mp3"
+    }
+  }
+}
