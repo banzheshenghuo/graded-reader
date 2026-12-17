@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-14",
+  "title": "The Unclaimed Parcel",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-14",
+  "added": "2026-12-14",
+  "tags": ["custom", "maimemo", "post-office"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.75,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-14/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Ash Tree Road 小邮局 Ravinder 的一天——柜台、分拣间、后间冰箱和邮票机里的电池、national service 的 secretary Mrs. Beck 的抱怨理论、坐在凳子上练英语的交换生、评估表上的 bias、纸张和冷水弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at eight" },
+        { "word": "prescription", "en": "a prescription and a customer's own parcel were the only two things nobody was allowed to move" },
+        { "word": "bias", "en": "his bias was toward numbers; Ravinder's was toward the customer nobody else would hold a parcel for" }
+      ]
+    }
+  }
+}
