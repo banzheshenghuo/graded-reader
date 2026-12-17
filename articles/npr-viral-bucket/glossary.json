@@ -1,0 +1,31 @@
+{
+  "groups": [
+    {
+      "name": "这个产品",
+      "words": [
+        { "word": "bucket", "level": "B2", "match": ["bucket", "buckets"], "en": "a round container with an open top, used to carry things", "note": "三版均有（主题核心词，不可替代）" },
+        { "word": "pail", "level": "C2", "match": ["pail"], "en": "another word for a bucket", "note": "仅 high" },
+        { "word": "gallon", "level": "C1", "match": ["gallon"], "en": "a unit for measuring liquid (about 3.8 liters)", "note": "仅 high" },
+        { "word": "feature", "level": "B2", "match": ["feature", "features"], "en": "a special part or quality of a product", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "网络走红",
+      "words": [
+        { "word": "viral", "level": "B2", "match": ["viral", "virality", "internet fame", "went viral"], "en": "spreading very fast online", "note": "三版均有" },
+        { "word": "meme", "level": "B2", "match": ["meme", "memes", "funny pictures"], "en": "a funny image or joke shared online", "note": "三版均有" },
+        { "word": "fade", "level": "C1", "match": ["fade"], "en": "to slowly become weaker or less", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "生意与营销",
+      "words": [
+        { "word": "founder", "level": "B2", "match": ["founder", "started"], "en": "the person who started a company", "note": "三版均有" },
+        { "word": "entrepreneur", "level": "B2", "match": ["entrepreneur", "businessman", "business starter"], "en": "a person who starts and runs a business", "note": "三版均有" },
+        { "word": "breakthrough", "level": "C1", "match": ["breakthrough", "big step forward"], "en": "an important new discovery or step", "note": "三版均有" },
+        { "word": "innovation", "level": "B2", "match": ["innovation", "new idea", "new tool"], "en": "a new idea, method or product", "note": "三版均有" },
+        { "word": "awareness", "level": "B2", "match": ["awareness", "people now know"], "en": "knowing that something exists", "note": "三版均有" }
+      ]
+    }
+  ]
+}

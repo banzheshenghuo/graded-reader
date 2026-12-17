@@ -1,0 +1,35 @@
+{
+  "slug": "npr-viral-bucket",
+  "title": "A Blue 5-Gallon Bucket Went Viral Over the Weekend. Yep, a Bucket",
+  "source": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-6079958",
+  "author": "NPR",
+  "date": "2026-12-16",
+  "added": "2026-12-17",
+  "tags": ["business", "marketing", "internet culture"],
+  "keyWords": ["viral", "MultiPail", "marketing", "practical value", "internet fame"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 3.5,
+      "target": "<2%",
+      "targetMet": false,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-viral-bucket/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.5,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-viral-bucket/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 5.9,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-viral-bucket/high.mp3"
+    }
+  },
+  "note": "低版 3.5% 未达 <2%：全文核心词 bucket（原文 19 次）无法替代，已把非引语的提及压到最少（low 保留 7 次）、其它词尽力降级，属「主题即生词」型，如实标注。"
+}
