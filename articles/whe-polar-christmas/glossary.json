@@ -1,0 +1,33 @@
+{
+  "groups": [
+    {
+      "name": "极地探险",
+      "words": [
+        { "word": "polar exploration", "level": "B2", "match": ["polar exploration", "exploring the far north", "polar explorer", "explorer"], "en": "travelling to the far north or south of the earth", "note": "三版均有（主题词）" },
+        { "word": "South Pole", "level": "C1", "match": ["South Pole", "the Pole", "bottom of the earth"], "en": "the southernmost point of the earth", "note": "三版均有" },
+        { "word": "cabin", "level": "B2", "match": ["cabin", "room"], "en": "a small room on a ship", "note": "三版均有" },
+        { "word": "crew", "level": "B2", "match": ["crew", "men", "group of men"], "en": "the group of people working on a ship", "note": "三版均有" },
+        { "word": "deck", "level": "B2", "match": ["deck", "floor"], "en": "the flat floor of a ship", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "圣诞食物",
+      "words": [
+        { "word": "plum pudding", "level": "C1", "match": ["plum pudding", "pudding", "cake"], "en": "a heavy sweet cake served at Christmas in Britain", "note": "三版均有（主题词）" },
+        { "word": "feast", "level": "B2", "match": ["feast", "big meal", "spread"], "en": "a large, special meal", "note": "三版均有" },
+        { "word": "roast", "level": "B2", "match": ["roast", "roasted", "cooked"], "en": "cooked in an oven or over a fire", "note": "三版均有" },
+        { "word": "cocoa", "level": "B2", "match": ["cocoa", "hot drink"], "en": "a hot drink made from chocolate", "note": "三版均有" },
+        { "word": "toast", "level": "B2", "match": ["toast", "a toast"], "en": "a wish for someone's health, said while raising a glass", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "情感与气氛",
+      "words": [
+        { "word": "hardship", "level": "C1", "match": ["hardships", "terrible cold", "days with little food"], "en": "a hard or difficult condition", "note": "三版均有" },
+        { "word": "desolate", "level": "C1", "match": ["desolate", "empty", "forlorn"], "en": "empty and without comfort", "note": "三版均有" },
+        { "word": "solemn", "level": "C1", "match": ["solemn"], "en": "very serious and calm", "note": "仅 high" },
+        { "word": "rejoicing", "level": "C2", "match": ["rejoicing", "joy"], "en": "great happiness and celebration", "note": "三版均有" }
+      ]
+    }
+  ]
+}

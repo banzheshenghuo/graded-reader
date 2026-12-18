@@ -1,0 +1,34 @@
+{
+  "slug": "whe-polar-christmas",
+  "title": "Christmas on a Polar Expedition",
+  "source": "World History Encyclopedia",
+  "sourceUrl": "https://www.worldhistory.org/article/3053/christmas-on-a-polar-expedition/",
+  "author": "World History Encyclopedia",
+  "date": "2026-12-18",
+  "added": "2026-12-18",
+  "tags": ["history", "exploration", "polar"],
+  "keyWords": ["polar exploration", "Shackleton", "Nansen", "Amundsen", "Christmas tradition", "South Pole"],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.0,
+      "target": "<2%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/whe-polar-christmas/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.5,
+      "target": "2–5%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/whe-polar-christmas/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.2,
+      "target": "5–8%",
+      "targetMet": true,
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/whe-polar-christmas/high.mp3"
+    }
+  }
+}
