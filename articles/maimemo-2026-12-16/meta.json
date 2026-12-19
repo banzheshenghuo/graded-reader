@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-16",
+  "title": "The Last Row",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-16",
+  "added": "2026-12-16",
+  "tags": ["custom", "maimemo", "theatre"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.93,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-16/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Quill Lane 小剧院 Sonia 的一天——观众席、灯控台、道具间和防火幕报警器里的电池、地区艺术委员会的 secretary Mrs. Dace 的抱怨理论、在侧门口练英语的交换生、评估表上的 bias、干燥道具和后台冷风弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "theory", "en": "a theatre is kept by its audience and not its seats, and Mrs. Dace has been testing that for eight years" },
+        { "word": "bias", "en": "his bias was toward numbers; Sonia's was toward the student who came back to see the same play" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at nine" }
+      ]
+    }
+  }
+}
