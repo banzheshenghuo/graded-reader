@@ -1,0 +1,252 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        {
+          "word": "secretary",
+          "level": "B1",
+          "match": [
+            "secretary"
+          ],
+          "note": "连锁的 Mrs. Prosser，从没在潮湿的周二站过工作台",
+          "en": "n. 秘书"
+        },
+        {
+          "word": "complain",
+          "level": "B1",
+          "match": [
+            "complain",
+            "complained"
+          ],
+          "note": "先抱怨打印纸，再抱怨雨，然后是膝盖",
+          "en": "v. 抱怨"
+        },
+        {
+          "word": "refrigerator",
+          "level": "A2",
+          "match": [
+            "refrigerator"
+          ],
+          "note": "后间冰箱，两个学徒的牛奶和三明治",
+          "en": "n. 冰箱"
+        },
+        {
+          "word": "foreign",
+          "level": "A2",
+          "match": [
+            "foreign"
+          ],
+          "note": "来换表电池的交换生",
+          "en": "adj. 外国的"
+        },
+        {
+          "word": "snack",
+          "level": "A1",
+          "match": [
+            "snack"
+          ],
+          "note": "给她一份，铁盒里留一份",
+          "en": "n. 零食"
+        },
+        {
+          "word": "frustrate",
+          "level": "B1",
+          "match": [
+            "frustrate",
+            "frustrated"
+          ],
+          "note": "维修单读不懂名字",
+          "en": "v. 使沮丧"
+        },
+        {
+          "word": "further",
+          "level": "B1",
+          "match": [
+            "further"
+          ],
+          "note": "further changes / further down the page",
+          "en": "adj./adv. 进一步的"
+        },
+        {
+          "word": "nightmare",
+          "level": "B1",
+          "match": [
+            "nightmare"
+          ],
+          "note": "雨天冰箱坏掉",
+          "en": "n. 噩梦"
+        },
+        {
+          "word": "briefcase",
+          "level": "B1",
+          "match": [
+            "briefcase"
+          ],
+          "note": "连锁巡查员的公文包，上一个待了五个月",
+          "en": "n. 公文包"
+        },
+        {
+          "word": "arrangements",
+          "level": "B1",
+          "match": [
+            "arrangements"
+          ],
+          "note": "每天早上的小安排",
+          "en": "n. 安排"
+        },
+        {
+          "word": "evaluation",
+          "level": "B2",
+          "match": [
+            "evaluation"
+          ],
+          "note": "评估表，他管它叫晨间标准",
+          "en": "n. 评估"
+        },
+        {
+          "word": "purple",
+          "level": "A1",
+          "match": [
+            "purple"
+          ],
+          "note": "紫布标表带架、紫标记处方铁盒、紫绳系最小螺丝盒",
+          "en": "adj. 紫色的"
+        },
+        {
+          "word": "theory",
+          "level": "B1",
+          "match": [
+            "theory"
+          ],
+          "note": "钟表铺是靠常客撑起来的，不是靠橱窗",
+          "en": "n. 理论"
+        },
+        {
+          "word": "encyclopedia",
+          "level": "B1",
+          "match": [
+            "encyclopedia"
+          ],
+          "note": "旧钟表学百科，两种机芯写错了也照信",
+          "en": "n. 百科全书"
+        },
+        {
+          "word": "battery",
+          "level": "A2",
+          "match": [
+            "battery"
+          ],
+          "note": "台灯电池 + 手表电池，同一词两种用",
+          "en": "n. 电池"
+        },
+        {
+          "word": "prescription",
+          "level": "B2",
+          "match": [
+            "prescription"
+          ],
+          "note": "顾客的处方，收在紫标记铁盒里",
+          "en": "n. 处方"
+        },
+        {
+          "word": "constraint",
+          "level": "C1",
+          "match": [
+            "constraint"
+          ],
+          "note": "连锁没说出口的约束：钱",
+          "en": "n. 限制"
+        },
+        {
+          "word": "medicine",
+          "level": "B1",
+          "match": [
+            "medicine"
+          ],
+          "note": "治眼睛的药，换过两次名字",
+          "en": "n. 药"
+        },
+        {
+          "word": "tutorial",
+          "level": "B2",
+          "match": [
+            "tutorial"
+          ],
+          "note": "连锁要求的视频教程，他还没看",
+          "en": "n. 教程"
+        },
+        {
+          "word": "consistency",
+          "level": "C1",
+          "match": [
+            "consistency"
+          ],
+          "note": "四十家分店的一致性比表本身更要紧",
+          "en": "n. 一致性"
+        },
+        {
+          "word": "cream",
+          "level": "A1",
+          "match": [
+            "cream"
+          ],
+          "note": "治溶剂和冷早晨弄裂的手的药膏",
+          "en": "n. 乳霜"
+        },
+        {
+          "word": "bias",
+          "level": "C1",
+          "match": [
+            "bias"
+          ],
+          "note": "巡察偏向数字，Ansel 偏向父亲戴过的那块表",
+          "en": "n. 偏见"
+        }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {
+          "word": "watch",
+          "level": "A2",
+          "match": [
+            "watch",
+            "watches"
+          ],
+          "note": "二十三年修的那些表",
+          "en": "n. 手表"
+        },
+        {
+          "word": "strap",
+          "level": "B2",
+          "match": [
+            "strap",
+            "straps"
+          ],
+          "note": "表带架和那副新表带",
+          "en": "n. 表带"
+        },
+        {
+          "word": "screwdriver",
+          "level": "B2",
+          "match": [
+            "screwdriver"
+          ],
+          "note": "从没拿过螺丝刀的人改的清单",
+          "en": "n. 螺丝刀"
+        },
+        {
+          "word": "horology",
+          "level": "C1",
+          "match": [
+            "horology"
+          ],
+          "note": "钟表学，那本旧百科的领域",
+          "en": "n. 钟表学"
+        }
+      ]
+    }
+  ]
+}
