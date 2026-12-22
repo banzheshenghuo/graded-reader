@@ -1,0 +1,253 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        {
+          "word": "secretary",
+          "level": "B1",
+          "match": [
+            "secretary"
+          ],
+          "note": "铁路公司的 Mrs. Kestrel，从没在雨里站过月台",
+          "en": "n. 秘书"
+        },
+        {
+          "word": "complain",
+          "level": "B1",
+          "match": [
+            "complain",
+            "complained"
+          ],
+          "note": "先抱怨打印纸，再抱怨雨，然后是髋",
+          "en": "v. 抱怨"
+        },
+        {
+          "word": "refrigerator",
+          "level": "A2",
+          "match": [
+            "refrigerator"
+          ],
+          "note": "后间冰箱，员工的牛奶和三明治",
+          "en": "n. 冰箱"
+        },
+        {
+          "word": "foreign",
+          "level": "A2",
+          "match": [
+            "foreign"
+          ],
+          "note": "对着时刻表练英语的交换生",
+          "en": "adj. 外国的"
+        },
+        {
+          "word": "snack",
+          "level": "A1",
+          "match": [
+            "snack"
+          ],
+          "note": "给她一份，铁盒里留一份",
+          "en": "n. 零食"
+        },
+        {
+          "word": "frustrate",
+          "level": "B1",
+          "match": [
+            "frustrate",
+            "frustrated"
+          ],
+          "note": "订票表读不懂名字",
+          "en": "v. 使沮丧"
+        },
+        {
+          "word": "further",
+          "level": "B1",
+          "match": [
+            "further"
+          ],
+          "note": "further changes / further down the page",
+          "en": "adj./adv. 进一步的"
+        },
+        {
+          "word": "nightmare",
+          "level": "B1",
+          "match": [
+            "nightmare"
+          ],
+          "note": "湿月台上冰箱坏掉",
+          "en": "n. 噩梦"
+        },
+        {
+          "word": "briefcase",
+          "level": "B1",
+          "match": [
+            "briefcase"
+          ],
+          "note": "公司巡察的公文包，上一个待了五个月",
+          "en": "n. 公文包"
+        },
+        {
+          "word": "arrangements",
+          "level": "B1",
+          "match": [
+            "arrangements"
+          ],
+          "note": "每天早上的小安排",
+          "en": "n. 安排"
+        },
+        {
+          "word": "evaluation",
+          "level": "B2",
+          "match": [
+            "evaluation"
+          ],
+          "note": "评估表，他管它叫晚间标准",
+          "en": "n. 评估"
+        },
+        {
+          "word": "purple",
+          "level": "A1",
+          "match": [
+            "purple"
+          ],
+          "note": "紫布标时刻表架、紫标记处方铁盒、紫绳系小票盒",
+          "en": "adj. 紫色的"
+        },
+        {
+          "word": "theory",
+          "level": "B1",
+          "match": [
+            "theory"
+          ],
+          "note": "车站是靠列车长撑起来的，不是靠钟",
+          "en": "n. 理论"
+        },
+        {
+          "word": "encyclopedia",
+          "level": "B1",
+          "match": [
+            "encyclopedia"
+          ],
+          "note": "旧铁路百科，两种信号写错了也照信",
+          "en": "n. 百科全书"
+        },
+        {
+          "word": "battery",
+          "level": "A2",
+          "match": [
+            "battery"
+          ],
+          "note": "收银机电池，每月一号换",
+          "en": "n. 电池"
+        },
+        {
+          "word": "prescription",
+          "level": "B2",
+          "match": [
+            "prescription"
+          ],
+          "note": "乘客的处方，收在紫标记铁盒里",
+          "en": "n. 处方"
+        },
+        {
+          "word": "constraint",
+          "level": "C1",
+          "match": [
+            "constraint"
+          ],
+          "note": "公司没说出口的约束：钱",
+          "en": "n. 限制"
+        },
+        {
+          "word": "medicine",
+          "level": "B1",
+          "match": [
+            "medicine"
+          ],
+          "note": "治手腕的药，换过两次名字",
+          "en": "n. 药"
+        },
+        {
+          "word": "tutorial",
+          "level": "B2",
+          "match": [
+            "tutorial"
+          ],
+          "note": "公司要求的视频教程，她还没看",
+          "en": "n. 教程"
+        },
+        {
+          "word": "consistency",
+          "level": "C1",
+          "match": [
+            "consistency"
+          ],
+          "note": "四十个车站的一致性比车本身更要紧",
+          "en": "n. 一致性"
+        },
+        {
+          "word": "cream",
+          "level": "A1",
+          "match": [
+            "cream"
+          ],
+          "note": "治冷风和油墨章弄裂的手的药膏",
+          "en": "n. 乳霜"
+        },
+        {
+          "word": "bias",
+          "level": "C1",
+          "match": [
+            "bias"
+          ],
+          "note": "巡察偏向数字，Wren 偏向回来买同一张票的乘客",
+          "en": "n. 偏见"
+        }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {
+          "word": "timetable",
+          "level": "B1",
+          "match": [
+            "timetable",
+            "timetables"
+          ],
+          "note": "时刻表架和那张表",
+          "en": "n. 时刻表"
+        },
+        {
+          "word": "platform",
+          "level": "B2",
+          "match": [
+            "platform"
+          ],
+          "note": "雨里的月台",
+          "en": "n. 月台"
+        },
+        {
+          "word": "passenger",
+          "level": "B1",
+          "match": [
+            "passenger",
+            "passengers"
+          ],
+          "note": "第一个和第二个进门的人",
+          "en": "n. 乘客"
+        },
+        {
+          "word": "signal",
+          "level": "B2",
+          "match": [
+            "signal",
+            "signals"
+          ],
+          "note": "百科里写错的两种信号",
+          "en": "n. 信号"
+        }
+      ]
+    }
+  ]
+}

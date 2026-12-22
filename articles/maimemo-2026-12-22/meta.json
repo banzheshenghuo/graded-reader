@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-22",
+  "title": "The Late Train",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-22",
+  "added": "2026-12-22",
+  "tags": ["custom", "maimemo", "railway"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.82,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-22/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Halden Halt 小火车站的售票处 Wren 的一天——售票窗、时刻表架、后间冰箱和收银机里的电池、铁路公司的 secretary Mrs. Kestrel 的抱怨理论、对着时刻表练英语的交换生、评估表上的 bias、冷风和油墨章弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "theory", "en": "a station is kept by its guard and not its clock, and Mrs. Kestrel has been testing that for nine years" },
+        { "word": "bias", "en": "his bias was toward numbers; Wren's was toward the passenger who came back for the same ticket" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at five" }
+      ]
+    }
+  }
+}
