@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-23",
+  "title": "The Second Sitting",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "tags": ["custom", "maimemo", "soup-kitchen"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.37,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-23/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。St Brigid's 社区食堂的 Greta 的一天——出餐口、储物间、黄油和奶油所在的冰箱、磅秤里的电池、慈善机构的 secretary Mrs. Hollis 的抱怨理论（厨房靠第二场而不是第一场）、来领零食的交换生、评估表上的 bias、热水和刷锅弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "theory", "en": "a kitchen is kept by its second sitting and not its first" },
+        { "word": "cream", "en": "the cream in the soup on the shelf and the doctor's cream on her hands" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision she makes at seven" }
+      ]
+    }
+  }
+}

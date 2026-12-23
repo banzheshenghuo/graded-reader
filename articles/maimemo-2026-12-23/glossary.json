@@ -1,0 +1,252 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        {
+          "word": "secretary",
+          "level": "B1",
+          "match": [
+            "secretary"
+          ],
+          "note": "慈善机构的 Mrs. Hollis，从没在周二站过出餐口",
+          "en": "n. 秘书"
+        },
+        {
+          "word": "complain",
+          "level": "B1",
+          "match": [
+            "complain",
+            "complained"
+          ],
+          "note": "先抱怨打印纸，再抱怨雨，然后是髋",
+          "en": "v. 抱怨"
+        },
+        {
+          "word": "refrigerator",
+          "level": "A2",
+          "match": [
+            "refrigerator"
+          ],
+          "note": "后间冰箱，黄油和汤里的奶油",
+          "en": "n. 冰箱"
+        },
+        {
+          "word": "foreign",
+          "level": "A2",
+          "match": [
+            "foreign"
+          ],
+          "note": "来领零食的交换生",
+          "en": "adj. 外国的"
+        },
+        {
+          "word": "snack",
+          "level": "A1",
+          "match": [
+            "snack"
+          ],
+          "note": "开饭前一份，铁盒里再留一份",
+          "en": "n. 零食"
+        },
+        {
+          "word": "frustrate",
+          "level": "B1",
+          "match": [
+            "frustrate",
+            "frustrated"
+          ],
+          "note": "用餐登记表读不懂名字",
+          "en": "v. 使沮丧"
+        },
+        {
+          "word": "further",
+          "level": "B1",
+          "match": [
+            "further"
+          ],
+          "note": "further changes / further down the page",
+          "en": "adj./adv. 进一步的"
+        },
+        {
+          "word": "nightmare",
+          "level": "B1",
+          "match": [
+            "nightmare"
+          ],
+          "note": "周二冰箱坏掉；更响的是空锅",
+          "en": "n. 噩梦"
+        },
+        {
+          "word": "briefcase",
+          "level": "B1",
+          "match": [
+            "briefcase"
+          ],
+          "note": "慈善机构巡察的公文包",
+          "en": "n. 公文包"
+        },
+        {
+          "word": "arrangements",
+          "level": "B1",
+          "match": [
+            "arrangements"
+          ],
+          "note": "每天早上的小安排",
+          "en": "n. 安排"
+        },
+        {
+          "word": "evaluation",
+          "level": "B2",
+          "match": [
+            "evaluation"
+          ],
+          "note": "评估表 + 她自己在账本上的评估",
+          "en": "n. 评估"
+        },
+        {
+          "word": "purple",
+          "level": "A1",
+          "match": [
+            "purple"
+          ],
+          "note": "紫布标罐头架、紫标记处方铁盒、紫绳系小勺盒",
+          "en": "adj. 紫色的"
+        },
+        {
+          "word": "theory",
+          "level": "B1",
+          "match": [
+            "theory"
+          ],
+          "note": "厨房靠第二场撑起来，不是第一场",
+          "en": "n. 理论"
+        },
+        {
+          "word": "encyclopedia",
+          "level": "B1",
+          "match": [
+            "encyclopedia"
+          ],
+          "note": "旧汤谱百科，两种汤底写错了也照信",
+          "en": "n. 百科全书"
+        },
+        {
+          "word": "battery",
+          "level": "A2",
+          "match": [
+            "battery"
+          ],
+          "note": "磅秤电池，每月一号换",
+          "en": "n. 电池"
+        },
+        {
+          "word": "prescription",
+          "level": "B2",
+          "match": [
+            "prescription"
+          ],
+          "note": "客人的处方，收在紫标记铁盒里",
+          "en": "n. 处方"
+        },
+        {
+          "word": "constraint",
+          "level": "C1",
+          "match": [
+            "constraint"
+          ],
+          "note": "慈善机构没说出口的约束：钱",
+          "en": "n. 限制"
+        },
+        {
+          "word": "medicine",
+          "level": "B1",
+          "match": [
+            "medicine"
+          ],
+          "note": "治膝盖的药，换过两次名字",
+          "en": "n. 药"
+        },
+        {
+          "word": "tutorial",
+          "level": "B2",
+          "match": [
+            "tutorial"
+          ],
+          "note": "机构要求的视频教程，她还没看",
+          "en": "n. 教程"
+        },
+        {
+          "word": "consistency",
+          "level": "C1",
+          "match": [
+            "consistency"
+          ],
+          "note": "四十个食堂的一致性比汤本身更要紧",
+          "en": "n. 一致性"
+        },
+        {
+          "word": "cream",
+          "level": "A1",
+          "match": [
+            "cream"
+          ],
+          "note": "汤里的奶油 + 手上那管处方药膏",
+          "en": "n. 乳霜；奶油"
+        },
+        {
+          "word": "bias",
+          "level": "C1",
+          "match": [
+            "bias"
+          ],
+          "note": "巡察偏向数字，Greta 偏向下周回来要同一碗的人",
+          "en": "n. 偏见"
+        }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {
+          "word": "hatch",
+          "level": "B2",
+          "match": [
+            "hatch"
+          ],
+          "note": "出餐口，整篇的中心",
+          "en": "n. 出餐口"
+        },
+        {
+          "word": "volunteer",
+          "level": "B1",
+          "match": [
+            "volunteer",
+            "volunteers"
+          ],
+          "note": "十八年带出的九个志愿者",
+          "en": "n. 志愿者"
+        },
+        {
+          "word": "bowl",
+          "level": "A2",
+          "match": [
+            "bowl",
+            "bowls"
+          ],
+          "note": "一天多少碗，常客自己那只碗",
+          "en": "n. 碗"
+        },
+        {
+          "word": "soup",
+          "level": "A1",
+          "match": [
+            "soup"
+          ],
+          "note": "汤和那锅最响的恐惧",
+          "en": "n. 汤"
+        }
+      ]
+    }
+  ]
+}
