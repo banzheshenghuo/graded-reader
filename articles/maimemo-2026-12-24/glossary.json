@@ -1,0 +1,252 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        {
+          "word": "secretary",
+          "level": "B1",
+          "match": [
+            "secretary"
+          ],
+          "note": "连锁的 Mrs. Drumm，从没在洗衣店过过周二",
+          "en": "n. 秘书"
+        },
+        {
+          "word": "complain",
+          "level": "B1",
+          "match": [
+            "complain",
+            "complained"
+          ],
+          "note": "先抱怨打印纸，再抱怨雨，然后是髋",
+          "en": "v. 抱怨"
+        },
+        {
+          "word": "refrigerator",
+          "level": "A2",
+          "match": [
+            "refrigerator"
+          ],
+          "note": "后间冰箱，助理的牛奶和三明治",
+          "en": "n. 冰箱"
+        },
+        {
+          "word": "foreign",
+          "level": "A2",
+          "match": [
+            "foreign"
+          ],
+          "note": "来练英语的交换生",
+          "en": "adj. 外国的"
+        },
+        {
+          "word": "snack",
+          "level": "A1",
+          "match": [
+            "snack"
+          ],
+          "note": "给她一份，铁盒里留一份",
+          "en": "n. 零食"
+        },
+        {
+          "word": "frustrate",
+          "level": "B1",
+          "match": [
+            "frustrate",
+            "frustrated"
+          ],
+          "note": "刷卡机读不懂名字",
+          "en": "v. 使沮丧"
+        },
+        {
+          "word": "further",
+          "level": "B1",
+          "match": [
+            "further"
+          ],
+          "note": "further changes / further down the page",
+          "en": "adj./adv. 进一步的"
+        },
+        {
+          "word": "nightmare",
+          "level": "B1",
+          "match": [
+            "nightmare"
+          ],
+          "note": "雨天冰箱坏；更响的是空转",
+          "en": "n. 噩梦"
+        },
+        {
+          "word": "briefcase",
+          "level": "B1",
+          "match": [
+            "briefcase"
+          ],
+          "note": "连锁巡察的公文包",
+          "en": "n. 公文包"
+        },
+        {
+          "word": "arrangements",
+          "level": "B1",
+          "match": [
+            "arrangements"
+          ],
+          "note": "每天早上的小安排",
+          "en": "n. 安排"
+        },
+        {
+          "word": "evaluation",
+          "level": "B2",
+          "match": [
+            "evaluation"
+          ],
+          "note": "评估表 + 她自己在本子上的评估",
+          "en": "n. 评估"
+        },
+        {
+          "word": "purple",
+          "level": "A1",
+          "match": [
+            "purple"
+          ],
+          "note": "紫布标洗涤剂架、紫标记处方铁盒、紫绳系小纽扣盒",
+          "en": "adj. 紫色的"
+        },
+        {
+          "word": "theory",
+          "level": "B1",
+          "match": [
+            "theory"
+          ],
+          "note": "洗衣店是靠常客撑起来的，不是靠机器",
+          "en": "n. 理论"
+        },
+        {
+          "word": "encyclopedia",
+          "level": "B1",
+          "match": [
+            "encyclopedia"
+          ],
+          "note": "旧织物护理百科，两个符号写错了也照信",
+          "en": "n. 百科全书"
+        },
+        {
+          "word": "battery",
+          "level": "A2",
+          "match": [
+            "battery"
+          ],
+          "note": "门铃里的电池，每月一号换",
+          "en": "n. 电池"
+        },
+        {
+          "word": "prescription",
+          "level": "B2",
+          "match": [
+            "prescription"
+          ],
+          "note": "顾客的处方，收在紫标记铁盒里",
+          "en": "n. 处方"
+        },
+        {
+          "word": "constraint",
+          "level": "C1",
+          "match": [
+            "constraint"
+          ],
+          "note": "连锁没说出口的约束：钱",
+          "en": "n. 限制"
+        },
+        {
+          "word": "medicine",
+          "level": "B1",
+          "match": [
+            "medicine"
+          ],
+          "note": "治手腕的药，换过两次名字",
+          "en": "n. 药"
+        },
+        {
+          "word": "tutorial",
+          "level": "B2",
+          "match": [
+            "tutorial"
+          ],
+          "note": "连锁要求的视频教程，她还没看",
+          "en": "n. 教程"
+        },
+        {
+          "word": "consistency",
+          "level": "C1",
+          "match": [
+            "consistency"
+          ],
+          "note": "四十家分店的一致性比机器本身更要紧",
+          "en": "n. 一致性"
+        },
+        {
+          "word": "cream",
+          "level": "A1",
+          "match": [
+            "cream"
+          ],
+          "note": "治洗涤剂和冷水弄裂的手的药膏",
+          "en": "n. 乳霜"
+        },
+        {
+          "word": "bias",
+          "level": "C1",
+          "match": [
+            "bias"
+          ],
+          "note": "巡察偏向数字，Halle 偏向每年冬天拿回同一件外套的人",
+          "en": "n. 偏见"
+        }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        {
+          "word": "drum",
+          "level": "A2",
+          "match": [
+            "drum"
+          ],
+          "note": "机器里那只滚筒",
+          "en": "n. 滚筒"
+        },
+        {
+          "word": "cycle",
+          "level": "B1",
+          "match": [
+            "cycle",
+            "cycles"
+          ],
+          "note": "那个吞币空转的长循环",
+          "en": "n. 周期"
+        },
+        {
+          "word": "tag",
+          "level": "A2",
+          "match": [
+            "tag",
+            "tags"
+          ],
+          "note": "Halle 会念的洗涤标签",
+          "en": "n. 标签"
+        },
+        {
+          "word": "detergent",
+          "level": "B1",
+          "match": [
+            "detergent"
+          ],
+          "note": "洗涤剂架",
+          "en": "n. 洗涤剂"
+        }
+      ]
+    }
+  ]
+}
