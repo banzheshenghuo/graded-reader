@@ -1,0 +1,46 @@
+{
+  "groups": [
+    {
+      "name": "主题核心（三版共有）",
+      "words": [
+        { "word": "spy", "level": "C1", "match": ["spy", "spies"], "en": "a person who secretly collects information for a country", "note": "三版均有（主题核心词）" },
+        { "word": "one-time pad", "level": "B2", "match": ["one-time pad", "one-time pads", "pad", "pads"], "en": "a code that can never be broken because its key is used only once", "note": "三版均有" },
+        { "word": "envelope", "level": "B2", "match": ["envelope", "envelopes"], "en": "a flat paper cover used to hold and send letters or papers", "note": "三版均有；low 只保留 1 次" },
+        { "word": "codeword", "level": "C2", "match": ["codeword", "codewords", "code word", "code words"], "en": "a word used as a secret sign in a code", "note": "三版均有" }
+      ]
+    },
+    {
+      "name": "加密方法（中/高版）",
+      "words": [
+        { "word": "encryption", "level": "C1", "match": ["encryption"], "en": "the act of changing information into a secret code", "note": "mid/high 保留；low 用 code" },
+        { "word": "cipher", "level": "C1", "match": ["cipher"], "en": "a secret way of writing that hides the meaning of a message", "note": "mid/high（引语内）；low 未出现" },
+        { "word": "decode", "level": "C1", "match": ["decode", "decoding"], "en": "to change a secret message back into normal language", "note": "mid/high 保留；low 用 break the code" },
+        { "word": "random", "level": "B2", "match": ["random", "randomly"], "en": "chosen without any plan or pattern", "note": "mid/high 保留；low 用 by chance" }
+      ]
+    },
+    {
+      "name": "冷战与设备背景",
+      "words": [
+        { "word": "logbook", "level": "C2", "match": ["logbook"], "en": "a book in which an official record of events is kept", "note": "mid/high；low 未出现" },
+        { "word": "automated", "level": "C1", "match": ["automated", "automate"], "en": "working by machine without a person", "note": "mid/high；low 未出现" },
+        { "word": "backup", "level": "C1", "match": ["backup"], "en": "something kept in reserve in case the main one fails", "note": "mid/high；low 未出现" },
+        { "word": "calendar", "level": "B2", "match": ["calendar"], "en": "a chart showing the days and months of a year", "note": "mid/high；low 用 a set day of the year" },
+        { "word": "frequency", "level": "B2", "match": ["frequency", "frequencies"], "en": "the radio wave level on which a station sends its signal", "note": "仅 high" },
+        { "word": "receiver", "level": "B2", "match": ["receiver"], "en": "the person who gets a message", "note": "仅 high；mid 用 who is meant to hear them" },
+        { "word": "operator", "level": "B2", "match": ["operator", "operators"], "en": "a person who works a machine or radio", "note": "仅 mid" }
+      ]
+    },
+    {
+      "name": "仅高版出现",
+      "words": [
+        { "word": "enthusiast", "level": "C1", "match": ["enthusiast"], "en": "a person who is very interested in a subject", "note": "仅 high" },
+        { "word": "era", "level": "B2", "match": ["era"], "en": "a long period of history with a special character", "note": "仅 high" },
+        { "word": "attempt", "level": "B2", "match": ["attempt", "attempts"], "en": "an act of trying to do something", "note": "仅 high；mid 用 effort" },
+        { "word": "decipher", "level": "C1", "match": ["decipher"], "en": "to find the meaning of something written in code", "note": "仅 high" },
+        { "word": "guesswork", "level": "C2", "match": ["guesswork"], "en": "the process of guessing instead of knowing", "note": "仅 high；mid 用 guessed" },
+        { "word": "weakness", "level": "B2", "match": ["weakness", "weaknesses"], "en": "a fault that can be used to attack something", "note": "mid/high；low 未出现" },
+        { "word": "arithmetic", "level": "C1", "match": ["arithmetic"], "en": "the basic math of adding, taking away and multiplying", "note": "仅 high（引语内）" }
+      ]
+    }
+  ]
+}

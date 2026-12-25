@@ -1,0 +1,83 @@
+{
+  "slug": "npr-numbers-stations",
+  "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+  "source": "NPR",
+  "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+  "author": "Geoff Brumfiel",
+  "date": "2026-12-24",
+  "added": "2026-12-25",
+  "tags": [
+    "history",
+    "cold war",
+    "technology"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.8,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "spy",
+          "en": "a person who secretly collects information for a country"
+        },
+        {
+          "word": "envelope",
+          "en": "a flat paper cover used to hold and send letters or papers"
+        },
+        {
+          "word": "one-time pad",
+          "en": "a code that can never be broken because its key is used only once"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-numbers-stations/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.4,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "encryption",
+          "en": "the act of changing information into a secret code"
+        },
+        {
+          "word": "spy",
+          "en": "a person who secretly collects information for a country"
+        },
+        {
+          "word": "random",
+          "en": "chosen without any plan or pattern"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-numbers-stations/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 6.2,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "encryption",
+          "en": "the act of changing information into a secret code"
+        },
+        {
+          "word": "decode",
+          "en": "to change a secret message back into normal language"
+        },
+        {
+          "word": "cipher",
+          "en": "a secret way of writing that hides the meaning of a message"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-numbers-stations/high.mp3"
+    }
+  },
+  "note": "借调自 NPR 科学版块（本周五历史日 WHE 与 Smithsonian 均被 Cloudflare 拦截、jina 阅读代理同样被拦）：题材为冷战遗留的短波数字电台，属历史/技术交叉。三版密度全部达标，high 保留了原始引语但把低价值难词降级。"
+}
