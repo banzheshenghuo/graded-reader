@@ -1,0 +1,83 @@
+{
+  "slug": "fortune-stay-at-home-parent-pay",
+  "title": "Trump wants to pay married stay-at-home parents. The average subsidy is $8,280 per child",
+  "source": "Fortune",
+  "sourceUrl": "https://fortune.com/2026/12/23/trump-pay-stay-at-home-parents-childcare-subsidy-hhs/",
+  "author": "Fernanda Tronco",
+  "date": "2026-12-23",
+  "added": "2026-12-24",
+  "tags": [
+    "finance",
+    "policy",
+    "families"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.5,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "childcare",
+          "en": "the care of children while parents work, usually paid for"
+        },
+        {
+          "word": "income",
+          "en": "the money a person or family earns"
+        },
+        {
+          "word": "fund",
+          "en": "a sum of money kept for a special purpose"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/fortune-stay-at-home-parent-pay/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 3.7,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "subsidy",
+          "en": "money the government pays to lower a cost for people"
+        },
+        {
+          "word": "fraud",
+          "en": "the crime of getting money by tricking people"
+        },
+        {
+          "word": "citizen",
+          "en": "a person who is legally a member of a country"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/fortune-stay-at-home-parent-pay/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 6.9,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "median",
+          "en": "the middle value in a set of numbers, half above and half below"
+        },
+        {
+          "word": "subsidy",
+          "en": "money the government pays to lower a cost for people"
+        },
+        {
+          "word": "spouse",
+          "en": "a husband or wife"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/fortune-stay-at-home-parent-pay/high.mp3"
+    }
+  },
+  "note": "原文 16.5%，三版全部达标。low 版把引语改为间接转述、删去移民条款金额细节；mid 版保留两位官员/机构的立场但引语转述；high 版保留 RFK Jr. 与 NAEYC 原话。"
+}

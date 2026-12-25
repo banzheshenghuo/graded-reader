@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "name": "核心替换词",
+      "words": [
+        { "word": "childcare", "level": "C1", "match": ["childcare"], "en": "the care of children while parents work, usually paid for", "note": "三版均有；low 用 child care" },
+        { "word": "income", "level": "B2", "match": ["income"], "en": "the money a person or family earns", "note": "三版均有；mid/high 用 income，low 用 income" },
+        { "word": "fund", "level": "B2", "match": ["fund", "funds"], "en": "a sum of money kept for a special purpose", "note": "三版均有；low 用 fund/pool" },
+        { "word": "subsidy", "level": "C1", "match": ["subsidy", "subsidies"], "en": "money the government pays to lower a cost for people", "note": "三版均有（主题核心词）" }
+      ]
+    },
+    {
+      "name": "B2 档替换词",
+      "words": [
+        { "word": "federal", "level": "B2", "match": ["federal"], "en": "connected with the national government of a country", "note": "mid/high 保留；low 用 government" },
+        { "word": "administration", "level": "B2", "match": ["administration"], "en": "the group of people who run a country's government", "note": "mid/high 保留；low 用 government" },
+        { "word": "association", "level": "B2", "match": ["association"], "en": "an official group of people who share an interest", "note": "mid/high 保留；low 用 group" },
+        { "word": "citizen", "level": "B2", "match": ["citizen", "citizens"], "en": "a person who is legally a member of a country", "note": "三版均有" },
+        { "word": "fraud", "level": "B2", "match": ["fraud"], "en": "the crime of getting money by tricking people", "note": "mid/high 保留；low 未出现" },
+        { "word": "ease", "level": "C1", "match": ["ease", "loosen"], "en": "to make a rule less strict", "note": "mid/high 保留；low 未出现" }
+      ]
+    },
+    {
+      "name": "仅高版出现",
+      "words": [
+        { "word": "estimate", "level": "B2", "match": ["estimate", "estimates"], "en": "a guess about an amount based on the facts you have", "note": "仅 high；mid/low 用 says/thinks" },
+        { "word": "proposal", "level": "B2", "match": ["proposal"], "en": "a plan that someone suggests", "note": "仅 high；mid/low 用 plan" },
+        { "word": "adopt", "level": "B2", "match": ["adopt"], "en": "to officially accept and start to use something", "note": "仅 high；mid/low 用 say yes/join" },
+        { "word": "spouse", "level": "C1", "match": ["spouse"], "en": "a husband or wife", "note": "仅 high；mid/low 用 the other parent" },
+        { "word": "exceed", "level": "B2", "match": ["exceed"], "en": "to be more than a certain amount", "note": "仅 high；mid 用 earn more than" },
+        { "word": "median", "level": "B2", "match": ["median"], "en": "the middle value in a set of numbers, half above and half below", "note": "仅 high；mid 用 typical，low 用 normal" },
+        { "word": "strict", "level": "B2", "match": ["strict", "stricter"], "en": "demanding that rules are followed exactly", "note": "仅 high；mid 用 lower limits" },
+        { "word": "assume", "level": "B2", "match": ["assume", "assumes"], "en": "to think something is true without proof", "note": "仅 high；mid 用 uses" },
+        { "word": "seek", "level": "B2", "match": ["seek"], "en": "to try to get something", "note": "仅 high；mid 用 ask for" },
+        { "word": "immigration", "level": "B2", "match": ["immigration"], "en": "the process of coming to live permanently in another country", "note": "仅 high；mid/low 用 right papers" }
+      ]
+    },
+    {
+      "name": "词表内搭配",
+      "words": [
+        { "word": "trade-off", "level": "B1", "match": ["trade-off"], "en": "a situation where getting one thing means losing another", "note": "mid/high 保留；low 未出现" },
+        { "word": "fiscal year", "level": "B2", "match": ["fiscal"], "en": "the 12-month period a government uses for its budget", "note": "仅 high；mid/low 用 2026" },
+        { "word": "taxpayer", "level": "C1", "match": ["taxpayer"], "en": "a person who pays tax", "note": "仅 high（引语内）" },
+        { "word": "eligible", "level": "C1", "match": ["eligible", "eligibility"], "en": "allowed to take part because you meet the rules", "note": "仅 high；mid/low 未出现" }
+      ]
+    }
+  ]
+}
