@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-25",
+  "title": "The Bent Wheel",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-25",
+  "added": "2026-12-25",
+  "tags": ["custom", "maimemo", "bike-shop"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 4.06,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-25/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Grove Lane 自行车修理铺的 Odo 的一天——工作台、轮胎架、后间小冰箱、工作灯里的电池、连锁的 secretary Mrs. Ferris 的抱怨理论、坐在凳子上等修轮的交换生、评估表上的 bias、机油和冷水弄裂的手与那管处方药膏，以及三处紫色标记。",
+      "keyWords": [
+        { "word": "nightmare", "en": "the quiet one is a dead refrigerator; the loud one is a frame that gives way under a rider on a hill" },
+        { "word": "bias", "en": "his bias was toward numbers; Odo's was toward the bicycle that comes back every spring for a service" },
+        { "word": "consistency", "en": "the consistency of it is not a personality; it is a decision he makes at seven" }
+      ]
+    }
+  }
+}
