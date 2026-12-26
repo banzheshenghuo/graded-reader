@@ -1,0 +1,43 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        { "word": "secretary", "level": "B1", "match": ["secretary"], "note": "六家诊所联营方的 Mrs. Dunphy，从没在凌晨四点的院子里站过", "en": "n. 秘书" },
+        { "word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨打印纸，再抱怨雨，膝盖最后说，顺序从不乱", "en": "v. 抱怨" },
+        { "word": "refrigerator", "level": "B2", "match": ["refrigerator"], "note": "后间放疫苗的那个冰箱，全篇的安静噩梦", "en": "n. 冰箱" },
+        { "word": "foreign", "level": "B1", "match": ["foreign"], "note": "外国来的交换生，和那只狗吞下去的异物（foreign body）", "en": "adj. 外国的；异体的" },
+        { "word": "snack", "level": "A2", "match": ["snack"], "note": "铁盒里给学生和狗主人的零食", "en": "n. 零食" },
+        { "word": "frustrate", "level": "B1", "match": ["frustrated", "frustrate"], "note": "赔款单卡住那个名字，让她泄气的是表格不是人", "en": "v. 使受挫" },
+        { "word": "further", "level": "B1", "match": ["further"], "note": "连锁的人还要再改，第三次用 further", "en": "adj./adv. 进一步的" },
+        { "word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "安静的那个是冰箱坏，响的那个是夜里的出诊电话", "en": "n. 噩梦" },
+        { "word": "briefcase", "level": "B2", "match": ["briefcase"], "note": "上一个拎公文包的人在任五个月", "en": "n. 公文包" },
+        { "word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "每天六点重做一遍的那套小安排", "en": "n. 安排（复数）" },
+        { "word": "evaluation", "level": "B1", "match": ["evaluation"], "note": "集团来人手里的那张评估表", "en": "n. 评估" },
+        { "word": "purple", "level": "B1", "match": ["purple"], "note": "三处紫色标记：疫苗架、处方铁盒、小针头盒", "en": "n./adj. 紫色" },
+        { "word": "theory", "level": "B1", "match": ["theory"], "note": "Mrs. Dunphy 那套「诊所靠农民不靠候诊室」的理论", "en": "n. 理论" },
+        { "word": "encyclopedia", "level": "B2", "match": ["encyclopedia"], "note": "比诊所还老、两处药写错的旧农书", "en": "n. 百科全书" },
+        { "word": "battery", "level": "B1", "match": ["battery", "batteries"], "note": "冷柜报警器和出诊灯里的电池，月初一换", "en": "n. 电池" },
+        { "word": "prescription", "level": "B2", "match": ["prescription", "prescriptions"], "note": "旧医生给她开的药膏方子，也是诊所里不许挪动的东西之一", "en": "n. 处方" },
+        { "word": "constraint", "level": "B2", "match": ["constraint"], "note": "集团没说出口的那条：钱", "en": "n. 约束" },
+        { "word": "medicine", "level": "A2", "match": ["medicine"], "note": "肩膀的药换过两个名字", "en": "n. 药" },
+        { "word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "新人必看的那个药柜视频教程", "en": "n. 教程" },
+        { "word": "consistency", "level": "B2", "match": ["consistency"], "note": "集团说六个分店要一致；她的那套一致是自己给的", "en": "n. 一致性" },
+        { "word": "cream", "level": "B1", "match": ["cream"], "note": "冷水加肥皂洗出来的干皮，用那管药膏", "en": "n. 乳膏" },
+        { "word": "bias", "level": "B2", "match": ["bias"], "note": "表格的偏向是数字，她的偏向是每年春天来一次的那两个农民", "en": "n. 偏见、倾向" }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        { "word": "vaccine", "level": "B2", "match": ["vaccines"], "note": "必须整夜冷藏的那批疫苗", "en": "n. 疫苗" },
+        { "word": "paperwork", "level": "B2", "match": ["paperwork"], "note": "归了集团之后多出来的那堆纸", "en": "n. 文书工作" },
+        { "word": "labour", "level": "B2", "match": ["labour"], "note": "in labour：母牛从十一点开始产犊", "en": "n. 分娩（英式拼写）" },
+        { "word": "calf", "level": "B2", "match": ["calf"], "note": "凌晨三点二十落地的小牛", "en": "n. 牛犊" },
+        { "word": "strap", "level": "B2", "match": ["strap"], "note": "公文包上一直没修的那根带子", "en": "n. 背带" },
+        { "word": "slip", "level": "B2", "match": ["slip"], "note": "她把接生时间写在用药单背面", "en": "n. 纸条" },
+        { "word": "heal", "level": "B2", "match": ["healed"], "note": "手好得太快，只会被要求做更多", "en": "v. 愈合" }
+      ]
+    }
+  ]
+}

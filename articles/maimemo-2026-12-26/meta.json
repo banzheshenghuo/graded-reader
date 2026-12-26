@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-26",
+  "title": "The Cold Box",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-26",
+  "added": "2026-12-26",
+  "tags": ["custom", "maimemo", "vet-practice"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 1.79,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-26/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Church Road 乡村兽医诊所的 Ines 的一天——七点的巡场、后间那个放疫苗的冰箱、冷柜报警器里的电池、六家诊所的 secretary Mrs. Dunphy 的抱怨顺序、坐在椅子上练英语的交换生、带 bias 的评估表、旧医生开的处方药膏、三处紫色标记，以及半夜一点半那通来自坡顶农场的电话。",
+      "keyWords": [
+        { "word": "refrigerator", "en": "a refrigerator that fails on a hot Friday is the quiet nightmare of the trade" },
+        { "word": "nightmare", "en": "the loud one was a cow that went down in a field at night; the one with a phone call attached" },
+        { "word": "prescription", "en": "a prescription and a farmer's own cow were the only two things in that practice nobody was allowed to move" }
+      ]
+    }
+  }
+}
