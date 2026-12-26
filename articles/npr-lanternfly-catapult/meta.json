@@ -1,0 +1,83 @@
+{
+  "slug": "npr-lanternfly-catapult",
+  "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+  "source": "NPR",
+  "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+  "author": "Jonathan Lambert",
+  "date": "2026-12-25",
+  "added": "2026-12-26",
+  "tags": [
+    "science",
+    "biology",
+    "animals"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.9,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "pee",
+          "en": "to pass liquid waste from the body"
+        },
+        {
+          "word": "sticky",
+          "en": "able to hold onto whatever it touches"
+        },
+        {
+          "word": "cheetah",
+          "en": "the fastest land animal, a large wild cat"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-lanternfly-catapult/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.6,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "gravity",
+          "en": "the force that pulls things down toward the ground"
+        },
+        {
+          "word": "invasive",
+          "en": "spreading into a new place and harming it"
+        },
+        {
+          "word": "cheetah",
+          "en": "the fastest land animal, a large wild cat"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-lanternfly-catapult/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.5,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "stylus",
+          "en": "a small pointed part or tool"
+        },
+        {
+          "word": "flicker",
+          "en": "something that moves with quick, light throws"
+        },
+        {
+          "word": "frivolous",
+          "en": "not serious or important"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-lanternfly-catapult/high.mp3"
+    }
+  },
+  "note": "周六自选日。原文 15.1%，三版全部达标。low 把 cicada/leafhopper/mold/evolution 等词换成日常说法并只留两条引语；mid 保留两条引语、其余转述；high 保留全部原话（已逐条核对与原文逐字一致）。"
+}

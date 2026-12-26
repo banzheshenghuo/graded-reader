@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "name": "主题核心（三版共有）",
+      "words": [
+        { "word": "pee", "level": "B2", "match": ["pee", "peeing"], "en": "to pass liquid waste from the body", "note": "三版均有（主题核心词）" },
+        { "word": "butt flicker", "level": "B2", "match": ["butt flicker", "flicker", "flick"], "en": "Bhamla's joking name for the body part that throws the drop away", "note": "三版均有" },
+        { "word": "sticky", "level": "B2", "match": ["sticky"], "en": "able to hold onto whatever it touches", "note": "三版均有" },
+        { "word": "cheetah", "level": "C1", "match": ["cheetah"], "en": "the fastest land animal, a large wild cat", "note": "三版均有（比较速度用）" }
+      ]
+    },
+    {
+      "name": "身体与液体",
+      "words": [
+        { "word": "stylus", "level": "C1", "match": ["stylus"], "en": "a small pointed part or tool", "note": "mid/high；low 用 a special body part" },
+        { "word": "gravity", "level": "C1", "match": ["gravity"], "en": "the force that pulls things down toward the ground", "note": "mid/high；low 用 falls down" },
+        { "word": "fluid", "level": "C1", "match": ["fluid", "fluids"], "en": "a liquid such as water", "note": "mid/high；low 用 liquid" },
+        { "word": "hinge", "level": "C1", "match": ["hinge"], "en": "a joint that lets something swing open and closed", "note": "mid/high；low 用 door that closes" },
+        { "word": "sap", "level": "B2", "match": ["sap"], "en": "the liquid that carries food inside a plant", "note": "仅 high（原话 phloem sap）；mid 用 juice" },
+        { "word": "fungus", "level": "C1", "match": ["fungus"], "en": "a simple living thing such as mold that grows on wet things", "note": "mid/high；low 用 make them sick" }
+      ]
+    },
+    {
+      "name": "生态与研究者",
+      "words": [
+        { "word": "invasive", "level": "B2", "match": ["invasive"], "en": "spreading into a new place and causing harm there", "note": "mid/high；low 用 comes from Asia" },
+        { "word": "organism", "level": "C1", "match": ["organism", "organisms"], "en": "any living thing, such as an animal or plant", "note": "仅 high（引语内）" },
+        { "word": "frivolous", "level": "C1", "match": ["frivolous"], "en": "not serious or important", "note": "mid/high（引语内）；low 用 silly" },
+        { "word": "evolution", "level": "B2", "match": ["evolution"], "en": "the slow change of living things over many generations", "note": "mid/high；low 用 all of life" },
+        { "word": "biophysicist", "level": "C1", "match": ["biophysicist"], "en": "a scientist who studies the physics of living things", "note": "mid/high；low 用 scientist" }
+      ]
+    }
+  ]
+}
