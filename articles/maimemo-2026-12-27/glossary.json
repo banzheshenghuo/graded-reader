@@ -1,0 +1,43 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        { "word": "secretary", "level": "B1", "match": ["secretary"], "note": "四家分院的 Mrs. Pellow，从没上过二楼值夜班", "en": "n. 秘书" },
+        { "word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨打印纸，再抱怨雨，膝盖最后说", "en": "v. 抱怨" },
+        { "word": "refrigerator", "level": "B2", "match": ["refrigerator"], "note": "治疗间里放夜药的那个冰箱", "en": "n. 冰箱" },
+        { "word": "foreign", "level": "B1", "match": ["foreign"], "note": "山上学院来的交换生，在窗边练英语", "en": "adj. 外国的" },
+        { "word": "snack", "level": "A2", "match": ["snack"], "note": "铁盒里给学生和那位早起探视者的零食", "en": "n. 零食" },
+        { "word": "frustrate", "level": "B1", "match": ["frustrated", "frustrate"], "note": "来访登记表卡住那个名字，让她泄气的是表格不是人", "en": "v. 使受挫" },
+        { "word": "further", "level": "B1", "match": ["further"], "note": "集团的人还要再改，三次用 further", "en": "adj./adv. 进一步的" },
+        { "word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "安静的那个是冰箱坏，响的那个是夜里有人摔在走廊上", "en": "n. 噩梦" },
+        { "word": "briefcase", "level": "B2", "match": ["briefcase"], "note": "上一个拎公文包的人在任四个月", "en": "n. 公文包" },
+        { "word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "每天六点留给夜班的那套小安排", "en": "n. 安排（复数）" },
+        { "word": "evaluation", "level": "B1", "match": ["evaluation"], "note": "集团来人手里的那张评估表", "en": "n. 评估" },
+        { "word": "purple", "level": "B1", "match": ["purple"], "note": "三处紫色标记：夜药架、处方盒、小勺盒", "en": "n./adj. 紫色" },
+        { "word": "theory", "level": "B1", "match": ["theory"], "note": "Mrs. Pellow 那套「护理院靠晚班不靠早班」的理论", "en": "n. 理论" },
+        { "word": "encyclopedia", "level": "B2", "match": ["encyclopedia"], "note": "比护理院还老、两条规矩写错的旧护理书", "en": "n. 百科全书" },
+        { "word": "battery", "level": "B1", "match": ["battery", "batteries"], "note": "呼叫铃里的电池，月初一换", "en": "n. 电池" },
+        { "word": "prescription", "level": "B2", "match": ["prescription", "prescriptions"], "note": "医生给 Marta 开的药膏方子，也是院里不许挪动的东西之一", "en": "n. 处方" },
+        { "word": "constraint", "level": "B2", "match": ["constraint"], "note": "集团没说出口的那条：钱", "en": "n. 约束" },
+        { "word": "medicine", "level": "A2", "match": ["medicine"], "note": "夜药、肩膀的药，全篇的主线动作", "en": "n. 药" },
+        { "word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "新人必看的那个发药视频教程", "en": "n. 教程" },
+        { "word": "consistency", "level": "B2", "match": ["consistency"], "note": "集团说四家分院要一致；她的那套一致是自己给的", "en": "n. 一致性" },
+        { "word": "cream", "level": "B1", "match": ["cream"], "note": "热水加薄手套洗裂的手，用那管药膏", "en": "n. 乳膏" },
+        { "word": "bias", "level": "B2", "match": ["bias"], "note": "表格的偏向是数字，她的偏向是那个用了十几年同一只茶杯的老人", "en": "n. 偏见、倾向" }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        { "word": "resident", "level": "B2", "match": ["resident", "residents"], "note": "院里的住户，全文出现最多的场景词", "en": "n. 住户、院民" },
+        { "word": "paperwork", "level": "B2", "match": ["paperwork"], "note": "归了集团之后多出来的那堆纸", "en": "n. 文书工作" },
+        { "word": "passage", "level": "B2", "match": ["passages"], "note": "七点巡场要走过的那两条长廊", "en": "n. 走廊" },
+        { "word": "tag", "level": "B2", "match": ["tag"], "note": "紫色标签，Marta 自己贴的", "en": "n. 标签" },
+        { "word": "awake", "level": "B2", "match": ["awake"], "note": "一点半还醒着的那位老人", "en": "adj. 醒着的" },
+        { "word": "heal", "level": "B2", "match": ["healed"], "note": "手好得太快，只会被要求做更多", "en": "v. 愈合" },
+        { "word": "hip", "level": "B2", "match": ["hip"], "note": "摔断髋骨，护理院里最响的那种噩梦", "en": "n. 髋部" }
+      ]
+    }
+  ]
+}

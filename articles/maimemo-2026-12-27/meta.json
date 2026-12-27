@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-27",
+  "title": "The Evening Round",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-27",
+  "added": "2026-12-27",
+  "tags": ["custom", "maimemo", "care-home"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 2.45,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-27/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Ashcroft Road 护理院的 Marta 的一天——七点的巡场、治疗间里放夜药的冰箱、呼叫铃里的电池、四家分院的 secretary Mrs. Pellow 的抱怨顺序、窗边练英语的交换生、带 bias 的评估表、医生开的处方药膏、三处紫色标记，以及一点半那通来自海外的生日电话。",
+      "keyWords": [
+        { "word": "nightmare", "en": "the quiet one is a refrigerator that fails on a hot Friday; the loud one is a resident on the floor with a broken hip" },
+        { "word": "consistency", "en": "the group's man said the homes required consistency; her own was made at seven o'clock whether or not the week had been kind" },
+        { "word": "prescription", "en": "a prescription and a resident's own cup were the only two things nobody was allowed to move" }
+      ]
+    }
+  }
+}
