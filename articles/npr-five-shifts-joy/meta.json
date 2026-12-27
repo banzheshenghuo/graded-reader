@@ -1,0 +1,83 @@
+{
+  "slug": "npr-five-shifts-joy",
+  "title": "Forget the resolutions. 5 shifts to unlock joy",
+  "source": "NPR",
+  "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+  "author": "NPR",
+  "date": "2026-12-17",
+  "added": "2026-12-27",
+  "tags": [
+    "wellbeing",
+    "psychology",
+    "lifestyle"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.3,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "widen",
+          "en": "to make something larger or broader"
+        },
+        {
+          "word": "regret",
+          "en": "a feeling of sadness about something you did or did not do"
+        },
+        {
+          "word": "critic",
+          "en": "a person who judges and points out faults"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-five-shifts-joy/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 2.5,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "mindset",
+          "en": "a fixed way of thinking about something"
+        },
+        {
+          "word": "judgment",
+          "en": "the act of forming an opinion about something"
+        },
+        {
+          "word": "meaningful",
+          "en": "having real importance or purpose"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-five-shifts-joy/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.2,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "accomplishment",
+          "en": "something you succeed in doing"
+        },
+        {
+          "word": "treadmill",
+          "en": "a machine for running in place; also a routine you cannot escape"
+        },
+        {
+          "word": "fulfillment",
+          "en": "the feeling that you are doing something worthwhile"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-five-shifts-joy/high.mp3"
+    }
+  },
+  "note": "周六自选日。原文 7.4%，high 版保留全部要点与 5 条 TRY THIS 实践段（相似度 0.93）；low 版只留每节一条要点与两三条核心引语；mid 版引语全部转为转述、保留全部 5 个要点。"
+}

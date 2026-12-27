@@ -1,0 +1,285 @@
+{
+  "groups": [
+    {
+      "name": "核心替换词（三版共有）",
+      "words": [
+        {
+          "word": "widen",
+          "level": "C1",
+          "match": [
+            "widen",
+            "widening",
+            "wider"
+          ],
+          "en": "to make something larger or broader",
+          "note": "三版均有；low 用 let more in"
+        },
+        {
+          "word": "critic",
+          "level": "B2",
+          "match": [
+            "critic",
+            "critics"
+          ],
+          "en": "a person who judges and points out faults",
+          "note": "low/high（inner critic）；mid 用 the voice that criticizes you"
+        },
+        {
+          "word": "regret",
+          "level": "B2",
+          "match": [
+            "regret",
+            "regrets"
+          ],
+          "en": "a feeling of sadness about something you did or did not do",
+          "note": "三版均有"
+        },
+        {
+          "word": "blame",
+          "level": "B2",
+          "match": [
+            "blame",
+            "blamed"
+          ],
+          "en": "to say that someone is responsible for something bad",
+          "note": "三版均有"
+        },
+        {
+          "word": "slip up",
+          "level": "B2",
+          "match": [
+            "slip",
+            "slips up"
+          ],
+          "en": "to make a small mistake",
+          "note": "三版均有"
+        },
+        {
+          "word": "hug",
+          "level": "B2",
+          "match": [
+            "hug"
+          ],
+          "en": "to hold someone close with your arms",
+          "note": "三版均有"
+        }
+      ]
+    },
+    {
+      "name": "仅中/高版出现",
+      "words": [
+        {
+          "word": "mindset",
+          "level": "B2",
+          "match": [
+            "mindset"
+          ],
+          "en": "a fixed way of thinking about something",
+          "note": "仅 high；mid/low 用 ways of thinking / feeling"
+        },
+        {
+          "word": "judgment",
+          "level": "B2",
+          "match": [
+            "judgment",
+            "judging"
+          ],
+          "en": "the act of forming an opinion about something",
+          "note": "三版均有（low 用 judging machine）"
+        },
+        {
+          "word": "psychiatrist",
+          "level": "B2",
+          "match": [
+            "psychiatrist"
+          ],
+          "en": "a doctor who treats mental illness",
+          "note": "high 保留；mid 用 doctor of the mind；low 用 doctor of the mind"
+        },
+        {
+          "word": "therapist",
+          "level": "B2",
+          "match": [
+            "therapist"
+          ],
+          "en": "a person trained to treat people with mental or emotional problems",
+          "note": "mid/high；low 未出现"
+        },
+        {
+          "word": "perspective",
+          "level": "B2",
+          "match": [
+            "perspective"
+          ],
+          "en": "a particular way of seeing or thinking about something",
+          "note": "high 保留；mid 用 view"
+        },
+        {
+          "word": "self-critical",
+          "level": "B2",
+          "match": [
+            "self-critical",
+            "self-criticism",
+            "criticize",
+            "criticizing",
+            "criticism"
+          ],
+          "en": "judging yourself too harshly",
+          "note": "mid/high；low 用 hard on ourselves"
+        },
+        {
+          "word": "distortion",
+          "level": "C1",
+          "match": [
+            "distortion"
+          ],
+          "en": "a false or twisted version of the truth",
+          "note": "high 保留；mid 用 false picture"
+        },
+        {
+          "word": "stir",
+          "level": "C1",
+          "match": [
+            "stir"
+          ],
+          "en": "to mix a liquid by moving a spoon around in it",
+          "note": "mid/high"
+        },
+        {
+          "word": "meaningful",
+          "level": "C1",
+          "match": [
+            "meaningful"
+          ],
+          "en": "having real importance or purpose",
+          "note": "mid/high；low 用 that feel like they matter"
+        },
+        {
+          "word": "jealousy",
+          "level": "B2",
+          "match": [
+            "jealousy"
+          ],
+          "en": "the feeling of wanting what someone else has",
+          "note": "mid/high"
+        },
+        {
+          "word": "ashamed",
+          "level": "B2",
+          "match": [
+            "ashamed",
+            "embarrassed"
+          ],
+          "en": "feeling bad or guilty about something you did",
+          "note": "mid/high"
+        },
+        {
+          "word": "sunset",
+          "level": "B2",
+          "match": [
+            "sunset"
+          ],
+          "en": "the time in the evening when the sun goes down",
+          "note": "mid/high"
+        },
+        {
+          "word": "overall",
+          "level": "B2",
+          "match": [
+            "overall"
+          ],
+          "en": "considering everything as a whole",
+          "note": "mid/high"
+        }
+      ]
+    },
+    {
+      "name": "仅高版出现",
+      "words": [
+        {
+          "word": "accomplishment",
+          "level": "C1",
+          "match": [
+            "accomplishment",
+            "accomplishments"
+          ],
+          "en": "something you succeed in doing",
+          "note": "仅 high；mid/low 用 work wheel"
+        },
+        {
+          "word": "treadmill",
+          "level": "C1",
+          "match": [
+            "treadmill"
+          ],
+          "en": "a machine for running in place; also a routine you cannot escape",
+          "note": "仅 high；mid/low 用 work wheel"
+        },
+        {
+          "word": "fulfillment",
+          "level": "C1",
+          "match": [
+            "fulfillment"
+          ],
+          "en": "the feeling that you are doing something worthwhile",
+          "note": "仅 high"
+        },
+        {
+          "word": "fleeting",
+          "level": "C1",
+          "match": [
+            "fleeting"
+          ],
+          "en": "lasting only a very short time",
+          "note": "仅 high；mid 用 brief"
+        },
+        {
+          "word": "awareness",
+          "level": "B2",
+          "match": [
+            "awareness"
+          ],
+          "en": "the state of noticing or knowing something",
+          "note": "仅 high"
+        },
+        {
+          "word": "nag",
+          "level": "C1",
+          "match": [
+            "nags",
+            "nagging"
+          ],
+          "en": "to keep bothering someone with the same worry or complaint",
+          "note": "仅 high；mid 用 bothers"
+        },
+        {
+          "word": "petty",
+          "level": "B2",
+          "match": [
+            "petty"
+          ],
+          "en": "small and unimportant",
+          "note": "仅 high；mid 用 small"
+        },
+        {
+          "word": "physique",
+          "level": "C1",
+          "match": [
+            "physique"
+          ],
+          "en": "the shape and size of a person's body",
+          "note": "仅 high；mid 用 body"
+        },
+        {
+          "word": "universe",
+          "level": "B2",
+          "match": [
+            "universe"
+          ],
+          "en": "all of space and everything in it",
+          "note": "仅 high；mid 用 world"
+        }
+      ]
+    }
+  ]
+}
