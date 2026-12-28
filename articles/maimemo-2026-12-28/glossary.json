@@ -1,0 +1,45 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        { "word": "secretary", "level": "B1", "match": ["secretary"], "note": "教育集团的四所分校秘书 Mrs. Bell，从没在讲故事时间进过阅览室", "en": "n. 秘书" },
+        { "word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨打印纸，再抱怨雨，膝盖最后说", "en": "v. 抱怨" },
+        { "word": "refrigerator", "level": "B2", "match": ["refrigerator"], "note": "后间那个放图书馆自己牛奶的小冰箱", "en": "n. 冰箱" },
+        { "word": "foreign", "level": "B1", "match": ["foreign"], "note": "山上学院来的交换生，在窗边练英语", "en": "adj. 外国的" },
+        { "word": "snack", "level": "A2", "match": ["snack"], "note": "铁盒里给老师和学生的零食", "en": "n. 零食" },
+        { "word": "frustrate", "level": "B1", "match": ["frustrated", "frustrate"], "note": "借书卡卡住那个名字，让她泄气的是表格不是人", "en": "v. 使受挫" },
+        { "word": "further", "level": "B1", "match": ["further"], "note": "校长还要再改，三次用 further", "en": "adj./adv. 进一步的" },
+        { "word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "安静的那个是冰箱坏，响的那个是孩子摔在地板上", "en": "n. 噩梦" },
+        { "word": "briefcase", "level": "B2", "match": ["briefcase"], "note": "上一个拎公文包的人在任六个月", "en": "n. 公文包" },
+        { "word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "每天四点留给下一位助手的那套小安排", "en": "n. 安排（复数）" },
+        { "word": "evaluation", "level": "B1", "match": ["evaluation"], "note": "校长手里的那张评估表", "en": "n. 评估" },
+        { "word": "purple", "level": "B1", "match": ["purple"], "note": "三处紫色标记：绘本架、借书卡盒、小印章盒", "en": "n./adj. 紫色" },
+        { "word": "theory", "level": "B1", "match": ["theory"], "note": "Mrs. Bell 那套「图书馆靠孩子不靠书架」的理论", "en": "n. 理论" },
+        { "word": "encyclopedia", "level": "B2", "match": ["encyclopedia"], "note": "比图书馆还老、两条规矩写错的旧童书百科", "en": "n. 百科全书" },
+        { "word": "battery", "level": "B1", "match": ["battery", "batteries"], "note": "投影仪里的电池，月初一换", "en": "n. 电池" },
+        { "word": "prescription", "level": "B2", "match": ["prescription"], "note": "校医开的药膏方子，收在三号紫色盒旁边的铁盒里", "en": "n. 处方" },
+        { "word": "constraint", "level": "B2", "match": ["constraint"], "note": "集团没说出口的那条：钱", "en": "n. 约束" },
+        { "word": "medicine", "level": "A2", "match": ["medicine"], "note": "肩膀的药换过两个名字", "en": "n. 药" },
+        { "word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "新人必看的那个系统视频教程", "en": "n. 教程" },
+        { "word": "consistency", "level": "B2", "match": ["consistency"], "note": "集团说四所要一致；她的那套一致是自己给的", "en": "n. 一致性" },
+        { "word": "cream", "level": "B1", "match": ["cream"], "note": "油墨加冷水洗出来的干皮，用那管药膏", "en": "n. 乳膏" },
+        { "word": "bias", "level": "B2", "match": ["bias"], "note": "表格的偏向是数字，她的偏向是每周五来借同一本鸟书的那个孩子", "en": "n. 偏见、倾向" }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        { "word": "helper", "level": "B2", "match": ["helper"], "note": "图书馆新来的助手，文中出现四次", "en": "n. 助手" },
+        { "word": "notebook", "level": "B2", "match": ["notebook"], "note": "Mrs. Bell 记通知的本子", "en": "n. 笔记本" },
+        { "word": "shelves", "level": "C1", "match": ["shelf", "shelves"], "note": "书架，理论里的另一半", "en": "n. 架子（复数）" },
+        { "word": "projector", "level": "C1", "match": ["projector"], "note": "放故事片用的投影仪", "en": "n. 投影仪" },
+        { "word": "librarian", "level": "C1", "match": ["librarian"], "note": "开门前就来送零食的那位图书管理员", "en": "n. 图书馆员" },
+        { "word": "ink", "level": "B2", "match": ["ink"], "note": "把她的手洗干的那层墨", "en": "n. 墨水" },
+        { "word": "tag", "level": "B2", "match": ["tag"], "note": "紫色标签，Nadia 自己贴的", "en": "n. 标签" },
+        { "word": "kneel", "level": "C1", "match": ["knelt"], "note": "她跪下来看那孩子摔到的地方", "en": "v. 跪下" },
+        { "word": "heal", "level": "B2", "match": ["healed"], "note": "手好得太快，只会被要求做更多", "en": "v. 愈合" }
+      ]
+    }
+  ]
+}

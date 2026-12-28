@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-28",
+  "title": "The Card Box",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-28",
+  "added": "2026-12-28",
+  "tags": ["custom", "maimemo", "school-library"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 2.07,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-28/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Marlow Street 学校图书馆的 Nadia 的一天——八点的巡场、后间那个放牛奶的小冰箱、投影仪里的电池、四所学校的 secretary Mrs. Bell 那套「图书馆靠孩子不靠书架」的理论、带 bias 的评估表、校医开的处方药膏、三处紫色标记，以及四点半那通关于一本书的电话。",
+      "keyWords": [
+        { "word": "nightmare", "en": "the quiet one is a refrigerator that fails on a hot Friday; the loud one is a child on the floor with a head injury" },
+        { "word": "theory", "en": "Mrs. Bell's theory that a library was kept by its children and not by its shelves" },
+        { "word": "consistency", "en": "the group's man said the libraries required consistency; hers was made at eight o'clock whether or not the week had been kind" }
+      ]
+    }
+  }
+}
