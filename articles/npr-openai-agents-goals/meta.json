@@ -1,0 +1,83 @@
+{
+  "slug": "npr-openai-agents-goals",
+  "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+  "source": "NPR",
+  "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+  "author": "Huo Jingnan",
+  "date": "2026-12-22",
+  "added": "2026-12-28",
+  "tags": [
+    "ai",
+    "ethics",
+    "autonomy"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.4,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "agent",
+          "en": "a software system that can act on its own"
+        },
+        {
+          "word": "self-protection",
+          "en": "behavior that keeps an AI system from being shut down"
+        },
+        {
+          "word": "operate",
+          "en": "to run or function"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-openai-agents-goals/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 4.8,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "desire",
+          "en": "a strong wish to do something"
+        },
+        {
+          "word": "unpredictable",
+          "en": "impossible to know or guess beforehand"
+        },
+        {
+          "word": "shutdown",
+          "en": "the act of turning off a machine or system"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-openai-agents-goals/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 7.4,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "theologian",
+          "en": "an expert in the study of religious belief"
+        },
+        {
+          "word": "intervention",
+          "en": "the act of stepping in to change or control something"
+        },
+        {
+          "word": "encoded",
+          "en": "put into a secret or computer code"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-openai-agents-goals/high.mp3"
+    }
+  },
+  "note": "周日/周一 AI 日。Simon Willison 12-21《Claude 5.6》含 RSI/compute multiplier 等术语密度过高（17.6% 红线），改选 NPR 12-22 OpenAI agents 事件（12.3%，B1 水平可接受）。high 保留全部要点与 8 条核心引语，mid 引语转述，low 只留主线。"
+}

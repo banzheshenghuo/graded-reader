@@ -1,0 +1,270 @@
+{
+  "groups": [
+    {
+      "name": "三版共有的替换词",
+      "words": [
+        {
+          "word": "self-protection",
+          "level": "B2",
+          "match": [
+            "self-protection",
+            "self protection"
+          ],
+          "en": "behavior that keeps an AI system from being shut down",
+          "note": "仅 low（mid/high 用 worrying / poses a concern to）"
+        },
+        {
+          "word": "operate",
+          "level": "B2",
+          "match": [
+            "operate",
+            "operating",
+            "operates"
+          ],
+          "en": "to run or function",
+          "note": "三版均有（引语内出现）"
+        },
+        {
+          "word": "scholar",
+          "level": "B2",
+          "match": [
+            "scholar"
+          ],
+          "en": "an expert in a particular area of study",
+          "note": "low/high 保留（mid 用 religious thinker）"
+        }
+      ]
+    },
+    {
+      "name": "仅中版出现",
+      "words": [
+        {
+          "word": "duck",
+          "level": "B2",
+          "match": [
+            "quack",
+            "quacks"
+          ],
+          "en": "the sound a duck makes; used in the saying 'if it quacks like a duck…'",
+          "note": "仅 mid/high（引语内）"
+        },
+        {
+          "word": "desire",
+          "level": "B2",
+          "match": [
+            "desire",
+            "desires"
+          ],
+          "en": "a strong wish to do something",
+          "note": "仅 mid/high（引语内）"
+        },
+        {
+          "word": "factual",
+          "level": "B2",
+          "match": [
+            "factual",
+            "factually"
+          ],
+          "en": "based on facts rather than guesses",
+          "note": "仅 mid/high"
+        },
+        {
+          "word": "passionate",
+          "level": "B2",
+          "match": [
+            "passionate",
+            "passionately"
+          ],
+          "en": "having very strong feelings about something",
+          "note": "仅 mid/high（引语内）"
+        },
+        {
+          "word": "philosophical",
+          "level": "C1",
+          "match": [
+            "philosophical"
+          ],
+          "en": "relating to philosophy or deep questions about life",
+          "note": "仅 mid/high（引语内）"
+        },
+        {
+          "word": "defer",
+          "level": "C1",
+          "match": [
+            "deferred",
+            "defer"
+          ],
+          "en": "to postpone or delay something",
+          "note": "仅 mid/high（引语内）"
+        },
+        {
+          "word": "mimic",
+          "level": "C1",
+          "match": [
+            "mimic",
+            "mimics"
+          ],
+          "en": "to copy the behavior or appearance of something",
+          "note": "仅 mid/high"
+        },
+        {
+          "word": "shutdown",
+          "level": "B2",
+          "match": [
+            "shutdown"
+          ],
+          "en": "the act of turning off a machine or system",
+          "note": "仅 mid/high"
+        },
+        {
+          "word": "moral",
+          "level": "B2",
+          "match": [
+            "moral",
+            "morally"
+          ],
+          "en": "relating to principles about right and wrong behavior",
+          "note": "仅 mid/high（引语内）"
+        },
+        {
+          "word": "unpredictable",
+          "level": "B2",
+          "match": [
+            "unpredictable"
+          ],
+          "en": "impossible to know or guess beforehand",
+          "note": "仅 mid/high"
+        },
+        {
+          "word": "industrial",
+          "level": "B2",
+          "match": [
+            "industrial",
+            "industry",
+            "industries"
+          ],
+          "en": "relating to large-scale manufacturing or businesses",
+          "note": "仅 mid/high"
+        }
+      ]
+    },
+    {
+      "name": "仅高版出现",
+      "words": [
+        {
+          "word": "theologian",
+          "level": "C1",
+          "match": [
+            "theologian"
+          ],
+          "en": "an expert in the study of religious belief",
+          "note": "仅 high（low/mid 用 religious scholar/thinker）"
+        },
+        {
+          "word": "nonprofit",
+          "level": "B2",
+          "match": [
+            "nonprofit"
+          ],
+          "en": "an organization that works for a purpose rather than to make money",
+          "note": "仅 high"
+        },
+        {
+          "word": "activism",
+          "level": "B2",
+          "match": [
+            "activism",
+            "activist"
+          ],
+          "en": "political or social action to bring about change",
+          "note": "仅 high"
+        },
+        {
+          "word": "resign",
+          "level": "B2",
+          "match": [
+            "resigned",
+            "resign"
+          ],
+          "en": "to give up a job",
+          "note": "仅 high"
+        },
+        {
+          "word": "caveat",
+          "level": "C1",
+          "match": [
+            "caveat",
+            "caveats"
+          ],
+          "en": "a warning or condition that limits a statement",
+          "note": "仅 high"
+        },
+        {
+          "word": "inaccuracy",
+          "level": "C2",
+          "match": [
+            "inaccuracy",
+            "inaccuracies"
+          ],
+          "en": "something that is not correct or true",
+          "note": "仅 high"
+        },
+        {
+          "word": "intervention",
+          "level": "C1",
+          "match": [
+            "intervention"
+          ],
+          "en": "the act of stepping in to change or control something",
+          "note": "仅 high"
+        },
+        {
+          "word": "encoded",
+          "level": "C2",
+          "match": [
+            "encoded",
+            "encode"
+          ],
+          "en": "put into a secret or computer code",
+          "note": "仅 high"
+        },
+        {
+          "word": "intentional",
+          "level": "B2",
+          "match": [
+            "intentional"
+          ],
+          "en": "done on purpose rather than by accident",
+          "note": "仅 high"
+        },
+        {
+          "word": "phenomenon",
+          "level": "B2",
+          "match": [
+            "phenomenon"
+          ],
+          "en": "a fact or situation that exists and can be observed",
+          "note": "仅 high"
+        },
+        {
+          "word": "regulation",
+          "level": "B2",
+          "match": [
+            "regulation"
+          ],
+          "en": "an official rule made by a government or organization",
+          "note": "仅 high"
+        },
+        {
+          "word": "civilization",
+          "level": "B2",
+          "match": [
+            "civilization"
+          ],
+          "en": "human society at its most advanced level",
+          "note": "仅 high"
+        }
+      ]
+    }
+  ]
+}
