@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2026-12-30",
+  "title": "The Purple Thread",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2026-12-30",
+  "added": "2026-12-30",
+  "tags": ["custom", "maimemo", "tailor-shop"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 2.72,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2026-12-30/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Cross Street 改衣铺的 Bess 的一天——八点的巡场、后间那个放牛奶的小冰箱、挂钟里的电池、四家分店的 secretary Mrs. Quinn 那套「改衣铺靠老主顾」的理论、带 bias 的评估表、医生开的处方药膏、三处紫色标记，以及一点半那通关于一条裂开后背的婚纱的电话。",
+      "keyWords": [
+        { "word": "nightmare", "en": "the quiet one is a refrigerator that fails on a hot Friday; the loud one is a wedding dress with the back gone at the last check" },
+        { "word": "theory", "en": "Mrs. Quinn's theory that an alterations shop was kept by its regulars" },
+        { "word": "purple", "en": "a purple note on the cotton thread, a second on the tickets tin, a third on the box of small needles" }
+      ]
+    }
+  }
+}
