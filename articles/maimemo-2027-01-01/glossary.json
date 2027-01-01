@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        { "word": "secretary", "level": "B1", "match": ["secretary"], "note": "四家分店的秘书 Mrs. Tarrant，从没卷起袖子进过暗房", "en": "n. 秘书" },
+        { "word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨打印纸，再抱怨雨，膝盖最后说", "en": "v. 抱怨" },
+        { "word": "refrigerator", "level": "B2", "match": ["refrigerator"], "note": "后间那个冷藏胶卷的小冰箱", "en": "n. 冰箱" },
+        { "word": "foreign", "level": "B1", "match": ["foreign"], "note": "山上学院来的交换生，在窗边练英语", "en": "adj. 外国的" },
+        { "word": "snack", "level": "A2", "match": ["snack"], "note": "铁盒里给学生和那位早到的客人的零食", "en": "n. 零食" },
+        { "word": "frustrate", "level": "B1", "match": ["frustrated", "frustrate"], "note": "明细单卡住那个名字，让她泄气的是表格不是人", "en": "v. 使受挫" },
+        { "word": "further", "level": "B1", "match": ["further"], "note": "集团的人还要再改，三次用 further", "en": "adj./adv. 进一步的" },
+        { "word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "安静的那个是冰箱坏，响的那个是婚礼的胶卷冲出来发绿", "en": "n. 噩梦" },
+        { "word": "briefcase", "level": "B2", "match": ["briefcase"], "note": "上一个拎公文包的人在任四个月", "en": "n. 公文包" },
+        { "word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "每天六点留给早班姑娘的那套小安排", "en": "n. 安排（复数）" },
+        { "word": "evaluation", "level": "B1", "match": ["evaluation"], "note": "集团来人手里的那张评估表", "en": "n. 评估" },
+        { "word": "purple", "level": "B1", "match": ["purple"], "note": "三处紫色标记：相纸架、处方抽屉、小夹子盒", "en": "n./adj. 紫色" },
+        { "word": "theory", "level": "B1", "match": ["theory"], "note": "Mrs. Tarrant 那套「照相馆靠老主顾撑」的理论", "en": "n. 理论" },
+        { "word": "encyclopedia", "level": "B2", "match": ["encyclopedia"], "note": "比铺子还老、两款胶片写错的旧摄影百科", "en": "n. 百科全书" },
+        { "word": "battery", "level": "B1", "match": ["battery", "batteries"], "note": "测光表里的电池，月初一换", "en": "n. 电池" },
+        { "word": "prescription", "level": "B2", "match": ["prescription"], "note": "一副眼镜的处方，加一管药膏的处方", "en": "n. 处方" },
+        { "word": "constraint", "level": "B2", "match": ["constraint"], "note": "集团没说出口的那条：钱", "en": "n. 约束" },
+        { "word": "medicine", "level": "A2", "match": ["medicine"], "note": "肩膀的药换过两个名字", "en": "n. 药" },
+        { "word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "新人必看的那段新机器视频教程", "en": "n. 教程" },
+        { "word": "consistency", "level": "B2", "match": ["consistency"], "note": "集团说四家要一致；她的那套一致是自己给的", "en": "n. 一致性" },
+        { "word": "cream", "level": "B1", "match": ["cream"], "note": "药水洗出来的干皮，用那管药膏", "en": "n. 乳膏" },
+        { "word": "bias", "level": "B2", "match": ["bias"], "note": "表格的偏向是数字，她的偏向是每年春天来拍一张证件照的那位先生", "en": "n. 偏见、倾向" }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        { "word": "shutter", "level": "C1", "match": ["shutter"], "note": "快门，按下之前她就知道客人要什么", "en": "n. 快门" },
+        { "word": "counter", "level": "B2", "match": ["counter"], "note": "柜台，巡场一圈的第二站", "en": "n. 柜台" },
+        { "word": "sleeve", "level": "B2", "match": ["sleeves"], "note": "sleeves rolled up：卷起袖子进暗房", "en": "n. 袖子" },
+        { "word": "slip", "level": "B2", "match": ["slips"], "note": "Mrs. Tarrant 寄来的单据", "en": "n. 纸条" },
+        { "word": "notebook", "level": "B2", "match": ["notebook"], "note": "Mrs. Tarrant 记单据的本子", "en": "n. 笔记本" },
+        { "word": "meter", "level": "B2", "match": ["meter"], "note": "light meter：测光表", "en": "n. 表、计" },
+        { "word": "bulb", "level": "B2", "match": ["bulb"], "note": "暗房里那只紫色灯泡", "en": "n. 灯泡" },
+        { "word": "drawer", "level": "B2", "match": ["drawer"], "note": "放处方单的那只抽屉", "en": "n. 抽屉" },
+        { "word": "clip", "level": "B2", "match": ["clips"], "note": "夹照片用的小夹子", "en": "n. 夹子" },
+        { "word": "tank", "level": "B2", "match": ["tank"], "note": "冲胶卷用的罐子", "en": "n. 罐、槽" },
+        { "word": "strip", "level": "C1", "match": ["strip"], "note": "冲出来的第一条底片", "en": "n. 条、带" },
+        { "word": "wipe", "level": "C1", "match": ["wipe"], "note": "the counter got a wipe：擦一遍柜台", "en": "n. 擦一遍" }
+      ]
+    }
+  ]
+}

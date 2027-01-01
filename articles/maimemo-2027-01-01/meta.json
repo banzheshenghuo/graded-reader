@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2027-01-01",
+  "title": "The Dark Room",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2027-01-01",
+  "added": "2027-01-01",
+  "tags": ["custom", "maimemo", "photo-studio"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 2.72,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2027-01-01/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Weller Street 照相馆的 Maud 的一天——八点的巡场、后间那个冷藏胶卷的小冰箱、测光表里的电池、四家分店的 secretary Mrs. Tarrant 那套「照相馆靠老主顾」的理论、带 bias 的评估表、医生开的配镜处方和药膏、三处紫色标记，以及一点半那通关于一卷冲不出来的胶卷的电话。",
+      "keyWords": [
+        { "word": "nightmare", "en": "the quiet one is a refrigerator that fails on a hot Friday; the loud one is a wedding party with the film gone green" },
+        { "word": "prescription", "en": "one prescription for glasses and another for a cream; a prescription and a customer's own negative were the two things nobody was allowed to move" },
+        { "word": "purple", "en": "a purple bulb on the paper shelf, a second purple on the drawer of prescriptions, a third on the box of small clips" }
+      ]
+    }
+  }
+}
