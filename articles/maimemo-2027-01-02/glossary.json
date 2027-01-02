@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "group": "易忘词 · 重点复现（墨墨 STICKING 22 词，文中 ≥3 次）",
+      "words": [
+        { "word": "secretary", "level": "B1", "match": ["secretary"], "note": "四家分店的秘书 Mrs. Sayer，从没在五点到过街角", "en": "n. 秘书" },
+        { "word": "complain", "level": "B1", "match": ["complain", "complained"], "note": "先抱怨打印纸，再抱怨雨，膝盖最后说", "en": "v. 抱怨" },
+        { "word": "refrigerator", "level": "B2", "match": ["refrigerator"], "note": "收银台下面那个冰牛奶和果汁的小冰箱", "en": "n. 冰箱" },
+        { "word": "foreign", "level": "B1", "match": ["foreign"], "note": "山上学院来的交换生，在架子边练英语", "en": "adj. 外国的" },
+        { "word": "snack", "level": "A2", "match": ["snack"], "note": "铁盒里给学生和那位赶头班车的客人的零食", "en": "n. 零食" },
+        { "word": "frustrate", "level": "B1", "match": ["frustrated", "frustrate"], "note": "学生登记表卡住那个名字，泄气的是表格不是人", "en": "v. 使受挫" },
+        { "word": "further", "level": "B1", "match": ["further"], "note": "集团的人还要再改，三次用 further", "en": "adj./adv. 进一步的" },
+        { "word": "nightmare", "level": "B1", "match": ["nightmare"], "note": "安静的那个是冰箱坏，响的那个是五点钟街角没有报", "en": "n. 噩梦" },
+        { "word": "briefcase", "level": "B2", "match": ["briefcase"], "note": "上一个拎公文包的人在任四个月", "en": "n. 公文包" },
+        { "word": "arrangements", "level": "B1", "match": ["arrangements"], "note": "每天六点留给早班姑娘的那套小安排", "en": "n. 安排（复数）" },
+        { "word": "evaluation", "level": "B1", "match": ["evaluation"], "note": "集团来人手里的那张评估表", "en": "n. 评估" },
+        { "word": "purple", "level": "B1", "match": ["purple"], "note": "三处紫色标记：杂志架、处方铁盒、小回形针盒", "en": "n./adj. 紫色" },
+        { "word": "theory", "level": "B1", "match": ["theory"], "note": "Mrs. Sayer 那套「报亭靠老主顾撑」的理论", "en": "n. 理论" },
+        { "word": "encyclopedia", "level": "B2", "match": ["encyclopedia"], "note": "比报亭还老、两款油墨写错的旧印刷百科", "en": "n. 百科全书" },
+        { "word": "battery", "level": "B1", "match": ["battery", "batteries"], "note": "收音机里的电池，月初一换", "en": "n. 电池" },
+        { "word": "prescription", "level": "B2", "match": ["prescription"], "note": "医生开的药膏方子，冬天用，每年十月去续", "en": "n. 处方" },
+        { "word": "constraint", "level": "B2", "match": ["constraint"], "note": "集团没说出口的那条：钱", "en": "n. 约束" },
+        { "word": "medicine", "level": "A2", "match": ["medicine"], "note": "肩膀的药换过两个名字", "en": "n. 药" },
+        { "word": "tutorial", "level": "B2", "match": ["tutorial"], "note": "新人必看的那段收银机视频教程", "en": "n. 教程" },
+        { "word": "consistency", "level": "B2", "match": ["consistency"], "note": "集团说四家要一致；她的那套一致是自己给的", "en": "n. 一致性" },
+        { "word": "cream", "level": "B1", "match": ["cream"], "note": "油墨加冷水洗裂的手，用那管药膏", "en": "n. 乳膏" },
+        { "word": "bias", "level": "B2", "match": ["bias"], "note": "表格的偏向是数字，她的偏向是每周五来买同一本杂志的那位女士", "en": "n. 偏见、倾向" }
+      ]
+    },
+    {
+      "group": "计划外生词",
+      "words": [
+        { "word": "counter", "level": "B2", "match": ["counter"], "note": "柜台，孩子数硬币的地方", "en": "n. 柜台" },
+        { "word": "rack", "level": "B2", "match": ["racks"], "note": "摆报纸的两层架子", "en": "n. 架子" },
+        { "word": "bundle", "level": "B2", "match": ["bundle", "bundles"], "note": "一捆报纸，早晨要拆绳的那种", "en": "n. 捆" },
+        { "word": "edition", "level": "B2", "match": ["edition"], "note": "morning edition：晨报", "en": "n. 版本、期" },
+        { "word": "helper", "level": "B1", "match": ["helper", "helpers"], "note": "Della 十六年里带过的七个帮手", "en": "n. 帮手" },
+        { "word": "slip", "level": "B2", "match": ["slips"], "note": "Mrs. Sayer 寄来的那张单据", "en": "n. 纸条" },
+        { "word": "notebook", "level": "B2", "match": ["notebook"], "note": "Mrs. Sayer 记单据的本子", "en": "n. 笔记本" },
+        { "word": "ink", "level": "B2", "match": ["ink"], "note": "洗裂她手的那层油墨", "en": "n. 墨水" },
+        { "word": "tag", "level": "B2", "match": ["tag"], "note": "紫色标签，Della 自己贴的", "en": "n. 标签" },
+        { "word": "clip", "level": "B2", "match": ["clips"], "note": "钉报纸的小回形针", "en": "n. 夹子" },
+        { "word": "wipe", "level": "C1", "match": ["wipe"], "note": "the counter got a wipe：擦一遍柜台", "en": "n. 擦一遍" },
+        { "word": "stack", "level": "B2", "match": ["stacked"], "note": "把报叠回架子上", "en": "v. 堆放" }
+      ]
+    }
+  ]
+}

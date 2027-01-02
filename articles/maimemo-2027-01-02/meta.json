@@ -1,0 +1,24 @@
+{
+  "slug": "maimemo-2027-01-02",
+  "title": "The Morning Edition",
+  "source": "Maimemo 词表定制",
+  "sourceUrl": "",
+  "author": "ZCode × 墨墨词表",
+  "date": "2027-01-02",
+  "added": "2027-01-02",
+  "tags": ["custom", "maimemo", "newsstand"],
+  "versions": {
+    "mid": {
+      "label": "定制",
+      "density": 3.27,
+      "target": "≤5%（非目标词）",
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/maimemo-2027-01-02/mid.mp3",
+      "desc": "墨墨词表定制：STICKING 22 词 ×3 滚动短文（连续零进度日规则）。Bridge Street 街角报刊亭的 Della 的一天——五点的巡场、收银台下那个冰牛奶的小冰箱、收音机里的电池、四家分店的 secretary Mrs. Sayer 那套「报亭靠老主顾」的理论、带 bias 的评估表、医生开的药膏处方、三处紫色标记，以及四点半那通说早报车坏在邻镇的电话。",
+      "keyWords": [
+        { "word": "nightmare", "en": "the quiet one is a refrigerator that fails on a hot Friday; the loud one is a morning with no papers on the corner" },
+        { "word": "prescription", "en": "a prescription and a regular's own reserved copy were the only two things in that stand nobody was allowed to move" },
+        { "word": "consistency", "en": "the group's man said the stands required consistency; hers was made at five o'clock whether or not the week had been kind" }
+      ]
+    }
+  }
+}
