@@ -1,0 +1,83 @@
+{
+  "slug": "npr-dry-january-pressure",
+  "title": "'Don't be boring!' How to cope with the social pressure to drink during Dry January",
+  "source": "NPR",
+  "sourceUrl": "https://www.npr.org/2025/01/08/nx-s1-5247767/dont-be-boring-how-to-cope-with-the-social-pressure-to-drink-during-dry-january",
+  "author": "Malaka Gharib",
+  "date": "2025-01-08",
+  "added": "2027-01-02",
+  "tags": [
+    "lifestyle",
+    "health",
+    "social pressure"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.3,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "soda",
+          "en": "a sweet drink with bubbles, like cola or lemonade"
+        },
+        {
+          "word": "priority",
+          "en": "something that is more important than other things"
+        },
+        {
+          "word": "harm",
+          "en": "damage or injury"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-dry-january-pressure/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 2.6,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "sober",
+          "en": "not drinking alcohol"
+        },
+        {
+          "word": "brunch",
+          "en": "a late morning meal eaten instead of breakfast and lunch"
+        },
+        {
+          "word": "counseling",
+          "en": "professional advice and support for personal problems"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-dry-january-pressure/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 5.9,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "conundrum",
+          "en": "a difficult problem"
+        },
+        {
+          "word": "vulnerable",
+          "en": "open to showing feelings or being hurt"
+        },
+        {
+          "word": "bartender",
+          "en": "a person who serves drinks at a bar"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/npr-dry-january-pressure/high.mp3"
+    }
+  },
+  "note": "1-02 周六自选日。NPR Life Kit 的 Dry January 专题（2025-01-08 首发，2026-12-31 重推）。原文 8.5%，三版全部达标。low 把 alcohol 换成 drink、sober 换成 not had a drink；high 保留全部原话与原文措辞（wrapping their heads around it、conundrum、vulnerable、revolving around alcohol）。"
+}

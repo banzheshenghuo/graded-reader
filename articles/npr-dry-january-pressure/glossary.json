@@ -1,0 +1,269 @@
+{
+  "groups": [
+    {
+      "name": "核心替换词（三版共有）",
+      "words": [
+        {
+          "word": "soda",
+          "level": "B2",
+          "match": [
+            "soda"
+          ],
+          "en": "a sweet drink with bubbles, like cola or lemonade",
+          "note": "三版均有（soda water）"
+        },
+        {
+          "word": "ginger",
+          "level": "B2",
+          "match": [
+            "ginger"
+          ],
+          "en": "a spicy root used in cooking and drinks",
+          "note": "三版均有（ginger beer）"
+        },
+        {
+          "word": "lime",
+          "level": "B2",
+          "match": [
+            "lime"
+          ],
+          "en": "a small green citrus fruit",
+          "note": "三版均有"
+        },
+        {
+          "word": "priority",
+          "level": "B2",
+          "match": [
+            "priority"
+          ],
+          "en": "something that is more important than other things",
+          "note": "三版均有（引语内）"
+        },
+        {
+          "word": "owe",
+          "level": "B2",
+          "match": [
+            "owe"
+          ],
+          "en": "to be in debt to someone; to have a duty to give something",
+          "note": "三版均有"
+        },
+        {
+          "word": "harm",
+          "level": "B2",
+          "match": [
+            "harm"
+          ],
+          "en": "damage or injury",
+          "note": "三版均有"
+        },
+        {
+          "word": "counseling",
+          "level": "B2",
+          "match": [
+            "counseling"
+          ],
+          "en": "professional advice and support for personal problems",
+          "note": "三版均有"
+        }
+      ]
+    },
+    {
+      "name": "戒酒与社交",
+      "words": [
+        {
+          "word": "sober",
+          "level": "B2",
+          "match": [
+            "sober"
+          ],
+          "en": "not drinking alcohol",
+          "note": "mid/high；low 用 not had a drink"
+        },
+        {
+          "word": "handle",
+          "level": "B2",
+          "match": [
+            "handle",
+            "handling"
+          ],
+          "en": "to deal with a situation",
+          "note": "mid/high；low 用 what to do"
+        },
+        {
+          "word": "supportive",
+          "level": "C1",
+          "match": [
+            "supportive"
+          ],
+          "en": "giving help and encouragement",
+          "note": "mid/high；low 用 kind"
+        },
+        {
+          "word": "brunch",
+          "level": "C1",
+          "match": [
+            "brunch"
+          ],
+          "en": "a late morning meal eaten instead of breakfast and lunch",
+          "note": "mid/high；low 用 lunch"
+        },
+        {
+          "word": "sip",
+          "level": "B2",
+          "match": [
+            "sip"
+          ],
+          "en": "to drink a small amount at a time",
+          "note": "mid/high；low 用 holding something"
+        },
+        {
+          "word": "founder",
+          "level": "B2",
+          "match": [
+            "founder"
+          ],
+          "en": "a person who started a company or group",
+          "note": "mid/high；low 用 runs a group"
+        },
+        {
+          "word": "revolve around",
+          "level": "C1",
+          "match": [
+            "revolve around",
+            "revolve"
+          ],
+          "en": "to have something as the main subject or purpose",
+          "note": "high；mid 用 center on，low 未出现"
+        }
+      ]
+    },
+    {
+      "name": "仅高版出现",
+      "words": [
+        {
+          "word": "conundrum",
+          "level": "C1",
+          "match": [
+            "conundrum",
+            "conundrums"
+          ],
+          "en": "a difficult problem",
+          "note": "仅 high；mid/low 用 problem"
+        },
+        {
+          "word": "vulnerable",
+          "level": "C1",
+          "match": [
+            "vulnerable"
+          ],
+          "en": "open to showing feelings or being hurt",
+          "note": "仅 high；mid 用 open"
+        },
+        {
+          "word": "societal",
+          "level": "C1",
+          "match": [
+            "societal"
+          ],
+          "en": "relating to society and its beliefs",
+          "note": "仅 high；mid 用 in society"
+        },
+        {
+          "word": "mingle",
+          "level": "C1",
+          "match": [
+            "mingle"
+          ],
+          "en": "to move around and talk to many people at a social event",
+          "note": "仅 high"
+        },
+        {
+          "word": "mimic",
+          "level": "C1",
+          "match": [
+            "mimic"
+          ],
+          "en": "to copy the way something is done",
+          "note": "仅 high"
+        },
+        {
+          "word": "avert",
+          "level": "C1",
+          "match": [
+            "avert"
+          ],
+          "en": "to prevent something bad from happening",
+          "note": "仅 high"
+        },
+        {
+          "word": "bartender",
+          "level": "C1",
+          "match": [
+            "bartender"
+          ],
+          "en": "a person who serves drinks at a bar",
+          "note": "仅 high；mid/low 用 bar worker"
+        },
+        {
+          "word": "outings",
+          "level": "C1",
+          "match": [
+            "outing",
+            "outings"
+          ],
+          "en": "short trips away from home for pleasure",
+          "note": "仅 high；mid/low 用 went out"
+        },
+        {
+          "word": "wrapping their heads around",
+          "level": "C1",
+          "match": [
+            "wrapping their heads around",
+            "wrap"
+          ],
+          "en": "trying hard to understand something",
+          "note": "仅 high；mid 用 understanding"
+        },
+        {
+          "word": "take the reins",
+          "level": "C1",
+          "match": [
+            "take the reins",
+            "rein"
+          ],
+          "en": "to take control of a situation",
+          "note": "仅 high；mid 用 take the lead"
+        },
+        {
+          "word": "anxiety",
+          "level": "B2",
+          "match": [
+            "anxiety"
+          ],
+          "en": "a feeling of worry and nervousness",
+          "note": "仅 high；mid/low 用 worried"
+        },
+        {
+          "word": "seek",
+          "level": "B2",
+          "match": [
+            "seek"
+          ],
+          "en": "to try to find or get something",
+          "note": "仅 high；mid/low 用 talk to a doctor"
+        },
+        {
+          "word": "medication",
+          "level": "B2",
+          "match": [
+            "medication",
+            "medications"
+          ],
+          "en": "medicine used to treat an illness",
+          "note": "仅 high；mid/low 用 medicine"
+        }
+      ]
+    }
+  ]
+}
