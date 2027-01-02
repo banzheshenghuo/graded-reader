@@ -1,0 +1,284 @@
+{
+  "groups": [
+    {
+      "name": "核心替换词（三版共有）",
+      "words": [
+        {
+          "word": "auto",
+          "level": "C1",
+          "match": [
+            "auto",
+            "automotive"
+          ],
+          "en": "relating to motor vehicles; another word for a car company",
+          "note": "三版均有（high 用 automotive，mid/low 用 auto）"
+        },
+        {
+          "word": "pickup",
+          "level": "B2",
+          "match": [
+            "pickup",
+            "pickups"
+          ],
+          "en": "a small truck with an open back for carrying things",
+          "note": "三版均有（主题核心词）"
+        },
+        {
+          "word": "affordable",
+          "level": "B2",
+          "match": [
+            "affordable",
+            "affordability"
+          ],
+          "en": "cheap enough for most people to buy",
+          "note": "三版均有"
+        },
+        {
+          "word": "startup",
+          "level": "B2",
+          "match": [
+            "startup"
+          ],
+          "en": "a new small company, often in technology",
+          "note": "mid/high；low 用 new company"
+        },
+        {
+          "word": "delivery",
+          "level": "B2",
+          "match": [
+            "delivery",
+            "deliver"
+          ],
+          "en": "the act of bringing goods to a customer",
+          "note": "mid/high；low 用 hand over"
+        },
+        {
+          "word": "deposit",
+          "level": "B2",
+          "match": [
+            "deposit"
+          ],
+          "en": "money paid first to hold an order",
+          "note": "mid/high；low 用 early order"
+        }
+      ]
+    },
+    {
+      "name": "汽车与配置",
+      "words": [
+        {
+          "word": "accessory",
+          "level": "B2",
+          "match": [
+            "accessory",
+            "accessories"
+          ],
+          "en": "an extra part added to something to make it more useful or attractive",
+          "note": "high；mid/low 用 extra parts"
+        },
+        {
+          "word": "manual",
+          "level": "B2",
+          "match": [
+            "manual",
+            "hand windows"
+          ],
+          "en": "done by hand, not by machine",
+          "note": "三版均有（high 用 manual windows）"
+        },
+        {
+          "word": "customize",
+          "level": "C1",
+          "match": [
+            "customize",
+            "customization"
+          ],
+          "en": "to change something to fit your own needs",
+          "note": "high；mid 用 change，low 用 change"
+        },
+        {
+          "word": "setup",
+          "level": "B2",
+          "match": [
+            "setup",
+            "setups"
+          ],
+          "en": "a particular way of arranging or organizing something",
+          "note": "mid/high；low 用 system"
+        },
+        {
+          "word": "install",
+          "level": "B2",
+          "match": [
+            "install"
+          ],
+          "en": "to put something in place so it can be used",
+          "note": "mid/high；low 用 add"
+        },
+        {
+          "word": "upfront",
+          "level": "C1",
+          "match": [
+            "upfront"
+          ],
+          "en": "paid or done before something else happens",
+          "note": "high；mid 用 first，low 用 before"
+        },
+        {
+          "word": "instructional",
+          "level": "C1",
+          "match": [
+            "instructional"
+          ],
+          "en": "designed to teach you how to do something",
+          "note": "high；mid/low 用 how-to"
+        }
+      ]
+    },
+    {
+      "name": "销售与数字",
+      "words": [
+        {
+          "word": "preorder",
+          "level": "C1",
+          "match": [
+            "preorder",
+            "preorders"
+          ],
+          "en": "an order placed before a product is available",
+          "note": "high；mid 用 early order，low 用 early-order"
+        },
+        {
+          "word": "revenue",
+          "level": "B2",
+          "match": [
+            "revenue"
+          ],
+          "en": "the total money a company receives from sales",
+          "note": "high；mid/low 用 sales money"
+        },
+        {
+          "word": "estimate",
+          "level": "B2",
+          "match": [
+            "estimate",
+            "estimates"
+          ],
+          "en": "a rough calculation of a value or amount",
+          "note": "mid/high；low 用 figure"
+        },
+        {
+          "word": "registration",
+          "level": "B2",
+          "match": [
+            "registration"
+          ],
+          "en": "the act of officially recording something",
+          "note": "mid；high 用 papers，low 未出现"
+        },
+        {
+          "word": "rating",
+          "level": "B2",
+          "match": [
+            "rating"
+          ],
+          "en": "an official measure of how good something is",
+          "note": "mid/high（EPA rating）"
+        },
+        {
+          "word": "purchase",
+          "level": "B2",
+          "match": [
+            "purchase",
+            "purchases"
+          ],
+          "en": "something you buy",
+          "note": "high；mid 用 buy"
+        },
+        {
+          "word": "fee",
+          "level": "B2",
+          "match": [
+            "fee",
+            "fees"
+          ],
+          "en": "money paid for a service",
+          "note": "high；mid/low 用 charge"
+        }
+      ]
+    },
+    {
+      "name": "仅高版出现",
+      "words": [
+        {
+          "word": "billionaire",
+          "level": "B2",
+          "match": [
+            "billionaire",
+            "billionaires",
+            "rich man",
+            "rich men"
+          ],
+          "en": "a person who has at least a billion dollars",
+          "note": "仅 high 用 rich men（未用 billionaire）；mid/low 同"
+        },
+        {
+          "word": "satellite",
+          "level": "B2",
+          "match": [
+            "satellite"
+          ],
+          "en": "a device sent into space to send signals or pictures",
+          "note": "仅 high；mid/low 用 space internet"
+        },
+        {
+          "word": "artificial",
+          "level": "B2",
+          "match": [
+            "artificial"
+          ],
+          "en": "made by people, not natural",
+          "note": "仅 high（artificial intelligence）"
+        },
+        {
+          "word": "found",
+          "level": "B2",
+          "match": [
+            "found",
+            "founded"
+          ],
+          "en": "to start an organization or company",
+          "note": "mid；high/low 用 set up"
+        },
+        {
+          "word": "handover",
+          "level": "C2",
+          "match": [
+            "handover",
+            "handovers"
+          ],
+          "en": "the act of giving something to someone",
+          "note": "仅 high；mid/low 用 delivery"
+        },
+        {
+          "word": "cutting",
+          "level": "C1",
+          "match": [
+            "cutting"
+          ],
+          "en": "removing or reducing something",
+          "note": "mid/high；low 用 making simpler"
+        },
+        {
+          "word": "decrease",
+          "level": "B2",
+          "match": [
+            "decrease"
+          ],
+          "en": "to become smaller or less",
+          "note": "mid；high 用 drop"
+        }
+      ]
+    }
+  ]
+}

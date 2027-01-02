@@ -1,0 +1,83 @@
+{
+  "slug": "fortune-slate-auto-electric-truck-production-bezos-tesla-cybertruck",
+  "title": "Jeff Bezos-backed Slate Auto starts building $24,950 electric truck as Tesla's Cybertruck winds down",
+  "source": "Fortune",
+  "sourceUrl": "https://fortune.com/2026/12/29/slate-auto-electric-truck-production-bezos-tesla-cybertruck/",
+  "author": "Fernanda Tronco",
+  "date": "2026-12-29",
+  "added": "2027-01-02",
+  "tags": [
+    "business",
+    "electric vehicles",
+    "competition"
+  ],
+  "versions": {
+    "low": {
+      "label": "低",
+      "density": 1.7,
+      "target": "<2%",
+      "targetMet": true,
+      "desc": "A2 摘编",
+      "keyWords": [
+        {
+          "word": "auto",
+          "en": "relating to motor vehicles; another word for a car company"
+        },
+        {
+          "word": "pickup",
+          "en": "a small truck with an open back for carrying things"
+        },
+        {
+          "word": "affordable",
+          "en": "cheap enough for most people to buy"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/fortune-slate-auto-electric-truck-production-bezos-tesla-cybertruck/low.mp3"
+    },
+    "mid": {
+      "label": "中",
+      "density": 3.2,
+      "target": "2–5%",
+      "targetMet": true,
+      "desc": "i+1 理想区",
+      "keyWords": [
+        {
+          "word": "deposit",
+          "en": "money paid first to hold an order"
+        },
+        {
+          "word": "estimate",
+          "en": "a rough calculation of a value or amount"
+        },
+        {
+          "word": "startup",
+          "en": "a new small company, often in technology"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/fortune-slate-auto-electric-truck-production-bezos-tesla-cybertruck/mid.mp3"
+    },
+    "high": {
+      "label": "高",
+      "density": 6.5,
+      "target": "5–8%",
+      "targetMet": true,
+      "desc": "接近原文",
+      "keyWords": [
+        {
+          "word": "accessory",
+          "en": "an extra part added to something to make it more useful or attractive"
+        },
+        {
+          "word": "customize",
+          "en": "to change something to fit your own needs"
+        },
+        {
+          "word": "preorder",
+          "en": "an order placed before a product is available"
+        }
+      ],
+      "audio": "https://zqfile.banzheshenghuo.com/graded-reader/fortune-slate-auto-electric-truck-production-bezos-tesla-cybertruck/high.mp3"
+    }
+  },
+  "note": "12-31 周四金融/商业日（跨日完成至 1-02）。原文 14.4%，三版全部达标。low 把 accessory/customize/preorder/revenue 等词换成 extra parts/change/early order/sales money；mid 与 high 之间的密度差靠 high 保留 accessory/customize/preorder/revenue 等词实现。"
+}
